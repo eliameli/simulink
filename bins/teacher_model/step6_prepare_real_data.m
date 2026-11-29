@@ -1,3 +1,4 @@
+function step6_prepare_real_data(data_dir, diagnostics)
 %% step6_prepare_real_data.m — реальные данные телефона B в осях и шаге,
 %  которые ожидает блок БИНС преподавателя
 %
@@ -17,7 +18,12 @@
 % ../phoneB/step4_heading_and_mag.m (поиск продольной оси МНК по GPS) -
 % тут просто переиспользуем ту же логику, без изменений в методе.
 
-clear; clc; close all;
+if nargin < 1
+    data_dir = fullfile('..', 'data', 'phone_B_phyphox');
+end
+if nargin < 2
+    diagnostics = true;
+end
 
 if ~exist(fullfile('..','figs'), 'dir')
     mkdir(fullfile('..','figs'));
@@ -27,23 +33,23 @@ end
 % Accelerometer.csv у phyphox - ПОЛНЫЙ акселерометр, С гравитацией -
 % это ровно то, что "видит" реальный прибор, и ровно то, что модель
 % называет A_meas (измеренное ускорение).
-accB = readtable(fullfile('..','data','phone_B_phyphox','Accelerometer.csv'), ...
+accB = readtable(fullfile(data_dir,'Accelerometer.csv'), ...
     'VariableNamingRule','preserve');
 t_acc = accB.("Time (s)");
 a_raw = [accB.("X (m/s^2)"), accB.("Y (m/s^2)"), accB.("Z (m/s^2)")];   % сырые оси телефона
 
-gyroB = readtable(fullfile('..','data','phone_B_phyphox','Gyroscope.csv'), ...
+gyroB = readtable(fullfile(data_dir,'Gyroscope.csv'), ...
     'VariableNamingRule','preserve');
 t_gyro = gyroB.("Time (s)");
 w_raw = [gyroB.("X (rad/s)"), gyroB.("Y (rad/s)"), gyroB.("Z (rad/s)")];
 
-linB = readtable(fullfile('..','data','phone_B_phyphox','Linear Accelerometer.csv'), ...
+linB = readtable(fullfile(data_dir,'Linear Accelerometer.csv'), ...
     'VariableNamingRule','preserve');
 t_lin = linB.("Time (s)");
 a_lin = [linB.("X (m/s^2)"), linB.("Y (m/s^2)"), linB.("Z (m/s^2)")];   % без гравитации - нужно для поиска осей
 
 %% 2) GPS - только чтобы найти оси машины (курс и начальные условия считаем позже)
-locB = readtable(fullfile('..','data','phone_B_phyphox','Location.csv'), ...
+locB = readtable(fullfile(data_dir,'Location.csv'), ...
     'VariableNamingRule','preserve');
 t_gps = locB.("Time (s)");
 hacc_gps = locB.("Horizontal Accuracy (m)");
@@ -150,25 +156,28 @@ fprintf('Готово: %d отсчётов на шаге 0.01 с, с %.2f по %
     numel(t_fixed), t_fixed(1), t_fixed(end));
 
 %% 7) Графики - смотрим, что получилось, ДО того как куда-то это подавать
-figure('Name', 'Телефон B - данные в осях машины, шаг 0.01с');
+if diagnostics
+    figure('Name', 'Телефон B - данные в осях машины, шаг 0.01с');
 
-subplot(2,1,1);
-plot(t_fixed, a_fixed(:,1), 'r'); hold on;
-plot(t_fixed, a_fixed(:,2), 'g');
-plot(t_fixed, a_fixed(:,3), 'b');
-grid on; xlabel('время, с'); ylabel('ускорение, м/с^2');
-legend('вперёд (X)', 'вверх (Y)', 'третья ось (Z = вперёд×вверх)', 'Location', 'best');
-title('Ускорение в осях машины - ось "вверх" в покое должна быть ~ +10 (гравитация)');
+    subplot(2,1,1);
+    plot(t_fixed, a_fixed(:,1), 'r'); hold on;
+    plot(t_fixed, a_fixed(:,2), 'g');
+    plot(t_fixed, a_fixed(:,3), 'b');
+    grid on; xlabel('время, с'); ylabel('ускорение, м/с^2');
+    legend('вперёд (X)', 'вверх (Y)', 'третья ось (Z = вперёд×вверх)', 'Location', 'best');
+    title('Ускорение в осях машины - ось "вверх" в покое должна быть ~ +10 (гравитация)');
 
-subplot(2,1,2);
-plot(t_fixed, rad2deg(w_fixed(:,1)), 'r'); hold on;
-plot(t_fixed, rad2deg(w_fixed(:,2)), 'g');
-plot(t_fixed, rad2deg(w_fixed(:,3)), 'b');
-grid on; xlabel('время, с'); ylabel('угловая скорость, град/с');
-legend('вокруг "вперёд" (крен)', 'вокруг "вверх" (курс)', 'вокруг третьей оси (тангаж)', 'Location', 'best');
-title('Угловая скорость в осях машины');
+    subplot(2,1,2);
+    plot(t_fixed, rad2deg(w_fixed(:,1)), 'r'); hold on;
+    plot(t_fixed, rad2deg(w_fixed(:,2)), 'g');
+    plot(t_fixed, rad2deg(w_fixed(:,3)), 'b');
+    grid on; xlabel('время, с'); ylabel('угловая скорость, град/с');
+    legend('вокруг "вперёд" (крен)', 'вокруг "вверх" (курс)', 'вокруг третьей оси (тангаж)', 'Location', 'best');
+    title('Угловая скорость в осях машины');
 
-saveas(gcf, fullfile('..','figs','step6_vehicle_axes.png'));
+    saveas(gcf, fullfile('..','figs','step6_vehicle_axes.png'));
+end
 
 save('step6_real_data.mat', 't_fixed', 'a_fixed', 'w_fixed', 'C', 'up_unit', 'fwd_unit', 'third_unit', ...
     't_good', 'v_good', 'dir_good');
+end

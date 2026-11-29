@@ -1,3 +1,4 @@
+function step6_initial_conditions()
 %% step6_initial_conditions.m — начальные условия для блока БИНС (реальные данные, телефон B)
 %
 % По заданию:
@@ -11,8 +12,6 @@
 % свести всё к ОДНОМУ начальному моменту (началу стоянки, где v=0),
 % "довозим" курс назад во времени интегралом гироскопа - это чисто
 % техническая привязка, не отдельный алгоритм ориентации.
-
-clear; clc; close all;
 
 load('step6_real_data.mat');   % t_fixed, a_fixed, w_fixed, C, up_unit, fwd_unit, third_unit, t_good, v_good, dir_good
 
@@ -99,7 +98,8 @@ r0 = [0 0 0];
 
 %% 7) Обрезаем данные - подаём в БИНС начиная с начала стоянки (а не со
 %     старта всей записи, где могли быть лишние манипуляции с телефоном)
-t_run = t_fixed(idx_start:end) - t_fixed(idx_start);   % время с нуля
+t_run_start = t_fixed(idx_start);
+t_run = t_fixed(idx_start:end) - t_run_start;   % время с нуля
 a_run = a_fixed(idx_start:end, :);
 w_run = w_fixed(idx_start:end, :);
 
@@ -109,4 +109,5 @@ fprintf('  start v = [0 0 0],  start r = [0 0 0]\n');
 fprintf('  длительность прогона: %.1f с\n', t_run(end));
 
 save('step6_initial_conditions.mat', 't_run', 'a_run', 'w_run', ...
-    'theta0', 'psi0', 'gamma0', 'v0', 'r0', 't_course_anchor', 'idx_move');
+    'theta0', 'psi0', 'gamma0', 'v0', 'r0', 't_course_anchor', 'idx_move', 't_run_start');
+end

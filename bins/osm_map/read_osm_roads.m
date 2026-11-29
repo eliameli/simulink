@@ -1,4 +1,4 @@
-function R = read_osm_roads(fname, lat0, lon0)
+function R = read_osm_roads(fname, lat0, lon0, h0)
 %READ_OSM_ROADS  Читает файл OpenStreetMap (.osm, XML) и достаёт из него дороги.
 %   R = read_osm_roads('map.osm', lat0, lon0)
 %
@@ -59,6 +59,10 @@ function R = read_osm_roads(fname, lat0, lon0)
 
         ow = regexp(w, '<tag\s+k="oneway"\s+v="([^"]+)"', 'tokens', 'once');
         is_oneway = ~isempty(ow) && any(strcmp(ow{1}, {'yes','1','true'}));
+        if isempty(ow)
+            is_roundabout = ~isempty(regexp(w, '<tag\s+k="junction"\s+v="roundabout"', 'once'));
+            is_oneway = strcmp(hw,'motorway') || is_roundabout;
+        end
         is_rev    = ~isempty(ow) && strcmp(ow{1}, '-1');   % односторонняя «против» порядка точек
         if is_rev, refs = fliplr(refs); is_oneway = true; end
 
@@ -90,11 +94,11 @@ function R = read_osm_roads(fname, lat0, lon0)
     R.s = R.s(keep); R.t = R.t(keep);
     R.type = TYPE(keep); R.oneway = ONEWAY(keep);
 
-    % ---------- 4. Локальные метры (плоская касательная плоскость) ----------
-    % x = R·cos(lat0)·Δlon, y = R·Δlat, углы в радианах. Для района в 2–3 км ошибка < 0,5 м.
-    Rz = 6378137;
-    R.x = deg2rad(R.lon - lon0) * Rz * cosd(lat0);
-    R.y = deg2rad(R.lat - lat0) * Rz;
+    % Узлы OSM без высоты считаем лежащими на высоте начала ENU.
+    if nargin < 4
+        h0 = 0;
+    end
+    [R.x, R.y] = wgs84_to_enu(R.lat, R.lon, h0, lat0, lon0, h0);
     R.len = hypot(R.x(R.s) - R.x(R.t), R.y(R.s) - R.y(R.t));
 
     fprintf('OSM: %d узлов всего, %d на дорогах; %d отрезков дорог, суммарно %.1f км\n', ...
