@@ -1,4 +1,4 @@
-function [roads, net, fixes, matches] = step6_run_bins(data_dir, diagnostics, osm_file)
+function [roads, net, fixes, matches, trip] = step6_run_bins(data_dir, diagnostics, osm_file, prepare_only)
 % Подаёт реальные данные телефона в BINS1 из модели преподавателя.
 
 % Входные порты (проверено чтением .mdl, номера портов - не угадано):
@@ -9,11 +9,22 @@ function [roads, net, fixes, matches] = step6_run_bins(data_dir, diagnostics, os
 %   5 = start angles  (начальные углы [тета; псi; гамма])
 % Выходные порты: 1 = r_e, 2 = v_e, 3 = ang
 
-if nargin < 1
+if nargin < 1 || isempty(data_dir)
     data_dir = fullfile('..', 'data', 'phone_B_phyphox');
 end
 if nargin < 2
     diagnostics = true;
+end
+
+if nargin < 3 || isempty(osm_file)
+    osm_file = fullfile('..','osm_map','map.osm');
+end
+if nargin < 4
+    prepare_only = false;
+end
+if prepare_only
+    step6_prepare_real_data(data_dir, false);
+    step6_initial_conditions();
 end
 
 if ~exist(fullfile('..','figs'), 'dir')
@@ -26,15 +37,6 @@ if ~exist('t_run_start', 'var')
     previous = load('step6_real_data.mat', 't_fixed');
     t_run_start = previous.t_fixed(end) - t_run(end);
 end
-
-%% 1) Собираем единый входной сигнал для корневых портов (в порядке 1..5)
-n = numel(t_run);
-start_r_rep      = repmat(r0,            n, 1);
-start_v_rep      = repmat(v0,            n, 1);
-start_angles_rep = repmat([theta0, psi0, gamma0], n, 1);
-
-u = [t_run, a_run, w_run, start_r_rep, start_v_rep, start_angles_rep];
-% столбцы: t | a(3) | w(3) | start_r(3) | start_v(3) | start_angles(3)
 
 %% GPS в общей системе ENU
 locB = readtable(fullfile(data_dir, 'Location.csv'), 'VariableNamingRule','preserve');
@@ -64,132 +66,53 @@ addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'osm_map'));
     h_gps(indices), origin(1), origin(2), origin(3));
 fixes = [t_gps_good, gps_east, gps_north, v_check(indices), course(indices), hacc_gps(indices)];
 
-%% 2) Настраиваем и запускаем модель
-% ВАЖНО: берём BINS1, а не BINS. У "BINS" (как мы разобрали раньше по
-% его схеме) нет внутри компенсации гравитации - в самой bins_model2.mdl
-% он намеренно питается БЕЗгравитационным ускорением прямо от генератора
-% траектории. Реальный акселерометр телефона всегда меряет С гравитацией
-% (в покое ~9.8 м/с^2, не 0) - это ровно то, для чего сделан "BINS1" (там
-% есть сумматор, вычитающий g). Отдельного файла BINS1.mdl в архиве нет -
-% вырезаем эту подсистему из bins_model2.mdl один раз и сохраняем рядом.
-with_map = nargin >= 3 && ~isempty(osm_file);
-mdl = 'BINS1_standalone';
-if with_map
-    mdl = 'BINS1_gps_roads';
-    roads = read_osm_roads(osm_file, origin(1), origin(2), origin(3));
-    net = road_network(roads);
+%% Входы сохранённой схемы BINS1_gps_roads.mdl
+roads = read_osm_roads(osm_file, origin(1), origin(2), origin(3));
+net = road_network(roads);
+ids = find(t_gps_good >= t_run_start & t_gps_good <= t_run_start+t_run(end));
+if isempty(ids), error('GPS и время прогона БИНС не пересекаются.'); end
+ticks = ceil(round((t_gps_good(ids)-t_run_start)*100, 8));
+for k = 2:numel(ticks)
+    ticks(k) = max(ticks(k), ticks(k-1)+1);
 end
-if ~isfile([mdl '.mdl']) && ~isfile([mdl '.slx'])
-    load_system('bins_model2');
-    new_system(mdl);
-    add_block('bins_model2/BINS1', [mdl '/BINS1']);
-    save_system(mdl);
-    close_system('bins_model2', 0);
-    fprintf('Создана модель %s с подсистемой BINS1\n', mdl);
+% Переход внутри предыдущего интервала 10 мс исключает промах
+% из-за округления на границе такта дискретного источника.
+gps_events = [max(0, (ticks-0.5)/100), ids];
+if ticks(1) > 0, gps_events = [0 0; gps_events]; end
+% Входы модели в исходных осях телефона. Поворот выполняют два
+% матричных блока Gain в схеме, с одинаковым базисом для a и w.
+axes_data = load('step6_real_data.mat', 'C');
+trip.phone_to_vehicle = axes_data.C.';
+acc = readtable(fullfile(data_dir,'Accelerometer.csv'), 'VariableNamingRule','preserve');
+gyro = readtable(fullfile(data_dir,'Gyroscope.csv'), 'VariableNamingRule','preserve');
+acc_xyz = acc{:, {'X (m/s^2)','Y (m/s^2)','Z (m/s^2)'}};
+gyro_xyz = gyro{:, {'X (rad/s)','Y (rad/s)','Z (rad/s)'}};
+trip.accel = [t_run, interp1(acc.("Time (s)"), acc_xyz, t_run_start+t_run, 'linear','extrap')];
+trip.gyro = [t_run, interp1(gyro.("Time (s)"), gyro_xyz, t_run_start+t_run, 'linear','extrap')];
+trip.r0 = r0;
+trip.v0 = v0;
+trip.angles = [theta0, psi0, gamma0];
+trip.stop_time = max(t_run(end), ticks(end)/100);
+trip.events = gps_events;
+trip.net = net;
+trip.fixes = fixes;
+matches = [];
+if prepare_only
+    return
 end
-load_system(mdl);
-if with_map
-    set_param([mdl '/BINS1'], 'Position', [225 90 360 305]);
-end
-
-% Внутри mdl - один блок, подсистема "BINS1" (5 входов, 3 выхода), без
-% проводов наружу. Чтобы ExternalInput было куда подключать, добавляем
-% корневые Inport/Outport и соединяем их с портами подсистемы. Каждый
-% раз пересобираем заново (удаляя старые, если остались от предыдущего
-% запуска) - так скрипт остаётся идемпотентным.
-% сначала убираем все провода на верхнем уровне (чтобы не остались
-% "висячие" соединения на портах подсистемы после удаления старых
-% Inport/Outport-блоков - именно это вызывало ошибку "destination
-% port already has a line connection" при повторном запуске)
-root_lines = find_system(mdl, 'SearchDepth', 1, 'FindAll', 'on', 'Type', 'line');
-for k = 1:numel(root_lines)
-    try, delete_line(root_lines(k)); catch, end
-end
-
-old_ports = [find_system(mdl, 'SearchDepth', 1, 'BlockType', 'Inport'); ...
-             find_system(mdl, 'SearchDepth', 1, 'BlockType', 'Outport')];
-for k = 1:numel(old_ports)
-    delete_block(old_ports{k});
-end
-
-in_names = {'In_a', 'In_w', 'In_startr', 'In_startv', 'In_startangles'};
-for k = 1:numel(in_names)
-    add_block('simulink/Sources/In1', [mdl '/' in_names{k}], ...
-        'Position', [40, 40 + 80*(k-1), 70, 60 + 80*(k-1)], ...
-        'PortDimensions', '3');   % каждый вход - вектор из 3 чисел, не скаляр
-    add_line(mdl, [in_names{k} '/1'], ['BINS1/' num2str(k)], 'autorouting', 'on');
-end
-out_names = {'Out_re', 'Out_ve', 'Out_ang'};
-for k = 1:numel(out_names)
-    add_block('simulink/Sinks/Out1', [mdl '/' out_names{k}], ...
-        'Position', [460, 60 + 90*(k-1), 490, 80 + 90*(k-1)]);
-    add_line(mdl, ['BINS1/' num2str(k)], [out_names{k} '/1'], 'autorouting', 'on');
-end
-if with_map
-    % Дискретный источник выдаёт номер фикса, координаты и время берутся
-    % из fixes. Индекс меняется только при поступлении нового измерения.
-    ids = find(t_gps_good >= t_run_start & t_gps_good <= t_run_start+t_run(end));
-    if isempty(ids), error('GPS и время прогона БИНС не пересекаются.'); end
-    ticks = ceil(round((t_gps_good(ids)-t_run_start)*100, 8));
-    for k = 2:numel(ticks)
-        ticks(k) = max(ticks(k), ticks(k-1)+1);
-    end
-    % Переход внутри предыдущего интервала 10 мс исключает промах
-    % из-за округления на границе такта дискретного источника.
-    gps_events = [max(0, (ticks-0.5)/100), ids];
-    if ticks(1) > 0, gps_events = [0 0; gps_events]; end
-    for name = {'GPS', 'Привязка к дороге', 'Matched GPS'}
-        path = [mdl '/' name{1}];
-        if getSimulinkBlockHandle(path) ~= -1, delete_block(path); end
-    end
-    add_block('simulink/Sources/From Workspace', [mdl '/GPS'], ...
-        'VariableName','gps_events', 'Interpolate','off', 'SampleTime','0.01', ...
-        'OutputAfterFinalValue','Holding final value', 'Position',[30 420 130 460]);
-    add_block('simulink/User-Defined Functions/Level-2 MATLAB S-Function', ...
-        [mdl '/Привязка к дороге'], 'FunctionName','gps_road_block', ...
-        'Parameters','road_geometry, gps_fixes', 'Position',[200 410 385 470]);
-    add_block('simulink/Sinks/To Workspace', [mdl '/Matched GPS'], ...
-        'VariableName','road_matches', 'SaveFormat','Array', ...
-        'MaxDataPoints','inf', 'Position',[455 420 580 460]);
-    add_line(mdl, 'GPS/1', 'Привязка к дороге/1');
-    add_line(mdl, 'Привязка к дороге/1', 'Matched GPS/1');
-end
-
-set_param(mdl, 'LoadExternalInput', 'on', 'ExternalInput', 'u');
-stop_time = t_run(end);
-if with_map
-    stop_time = max(stop_time, ticks(end)/100);
-end
-set_param(mdl, 'StopTime', sprintf('%.17g', stop_time));
-set_param(mdl, 'SaveOutput', 'on', 'OutputSaveName', 'yout', 'SaveFormat', 'Array');
-set_param(mdl, 'SaveTime', 'on', 'TimeSaveName', 'tout');
-% модель старая (сохранена в формате ~2015 года) - без этого sim() вернёт
-% просто массив времени вместо объекта с .get(...)
-set_param(mdl, 'ReturnWorkspaceOutputs', 'on');
-if with_map
-    % Источники и параметры S-функции остаются доступны при открытии .slx.
-    ws = get_param(mdl, 'ModelWorkspace');
-    assignin(ws, 'gps_events', gps_events);
-    assignin(ws, 'gps_fixes', fixes);
-    assignin(ws, 'road_geometry', net);
-end
-save_system(mdl);
-
-% Явно передаём вход в Simulink из локальной области функции.
+mdl = 'BINS1_gps_roads';
 simInput = Simulink.SimulationInput(mdl);
-simInput = simInput.setVariable('u', u);
+simInput = simInput.setVariable('trip', trip);
+simInput = simInput.setModelParameter('ReturnWorkspaceOutputs', 'on');
 simOut = sim(simInput);
-if with_map
-    log = simOut.get('road_matches');
-    matches = log(log(:,1)>0 & [true; diff(log(:,1))~=0], :);
-    if ~isequal(matches(:,1), ids)
-        error('В журнале Simulink пропущены GPS-измерения.');
-    end
+log = simOut.get('road_matches');
+matches = log(log(:,1)>0 & [true; diff(log(:,1))~=0], :);
+if ~isequal(matches(:,1), ids)
+    error('В журнале Simulink пропущены GPS-измерения.');
 end
-
-t_out = simOut.get('tout');
-y_out = simOut.get('yout');   % столбцы: r_e(1:3) | v_e(4:6) | ang(7:9)
-
+trajectory = simOut.get('bins_state');
+t_out = trajectory.Time;
+y_out = trajectory.Data;
 r_e = y_out(:, 1:3);
 v_e = y_out(:, 4:6);
 ang = y_out(:, 7:9);
