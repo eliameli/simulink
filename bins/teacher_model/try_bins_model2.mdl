@@ -23,10 +23,15 @@ __MWOPC_PART_BEGIN__ /[Content_Types].xml
   <Override ContentType="application/vnd.mathworks.simulink.pluginParameters+xml" PartName="/simulink/plugins/sl_paper_props.xml"/>
   <Override ContentType="application/vnd.mathworks.simulink.ScheduleCore+xml" PartName="/simulink/ScheduleCore.xml"/>
   <Override ContentType="application/vnd.mathworks.simulink.ScheduleEditor+xml" PartName="/simulink/ScheduleEditor.xml"/>
-  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_18.xml"/>
-  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_26.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_15.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_24.xml"/>
   <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_33.xml"/>
-  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_9.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_42.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_57.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_70.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_83.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_91.xml"/>
+  <Override ContentType="application/vnd.mathworks.stateflow.chart+xml" PartName="/simulink/stateflow/chart_98.xml"/>
   <Override ContentType="application/vnd.mathworks.stateflow.machine+xml" PartName="/simulink/stateflow/machine.xml"/>
   <Override ContentType="application/vnd.mathworks.simulink.blockDiagram+xml" PartName="/simulink/windowsInfo.xml"/>
 </Types>
@@ -51,8 +56,8 @@ __MWOPC_PART_BEGIN__ /metadata/coreProperties.xml
   <dcterms:created xsi:type="dcterms:W3CDTF">2014-11-20T10:00:32Z</dcterms:created>
   <dc:creator>me</dc:creator>
   <cp:lastModifiedBy>Senia</cp:lastModifiedBy>
-  <dcterms:modified xsi:type="dcterms:W3CDTF">2026-11-30T20:50:22Z</dcterms:modified>
-  <cp:revision>21.0</cp:revision>
+  <dcterms:modified xsi:type="dcterms:W3CDTF">2026-12-06T10:38:11Z</dcterms:modified>
+  <cp:revision>21.11</cp:revision>
   <cp:version>R2024a</cp:version>
 </cp:coreProperties>
 
@@ -85,8 +90,17 @@ __MWOPC_PART_BEGIN__ /simulink/_rels/blockdiagram.xml.rels
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
   <Relationship Id="CanvasColor_246" Target="bdmxdata/CanvasColor_246.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="CanvasColor_263" Target="bdmxdata/CanvasColor_263.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="CanvasColor_272" Target="bdmxdata/CanvasColor_272.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="CanvasColor_283" Target="bdmxdata/CanvasColor_283.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
   <Relationship Id="FrameSettings_246" Target="bdmxdata/FrameSettings_246.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="FrameSettings_263" Target="bdmxdata/FrameSettings_263.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="FrameSettings_272" Target="bdmxdata/FrameSettings_272.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="FrameSettings_283" Target="bdmxdata/FrameSettings_283.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
   <Relationship Id="NumPorts_246" Target="bdmxdata/NumPorts_246.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="NumPorts_263" Target="bdmxdata/NumPorts_263.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="NumPorts_272" Target="bdmxdata/NumPorts_272.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
+  <Relationship Id="NumPorts_283" Target="bdmxdata/NumPorts_283.mxarray" Type="http://schemas.mathworks.com/simulinkModel/2015/relationships/modelMxArray"/>
   <Relationship Id="ScheduleCore" Target="ScheduleCore.xml" Type="http://schemas.mathworks.com/simulink/2013/relationships/ScheduleCore"/>
   <Relationship Id="ScheduleEditor" Target="ScheduleEditor.xml" Type="http://schemas.mathworks.com/simulink/2013/relationships/ScheduleEditor"/>
   <Relationship Id="SimscapeModelParametersPlugin" Target="plugins/SimscapeModelParametersPlugin.xml" Type="http://schemas.mathworks.com/simulinkModel/2014/relationships/pluginParameters"/>
@@ -126,10 +140,37 @@ __MWOPC_PART_BEGIN__ /simulink/bddefaults.xml
 __MWOPC_PART_BEGIN__ /simulink/bdmxdata/CanvasColor_246.mxarray BASE64
 AAFJTQAAAAAOAAAASAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAADAAAAAQAAAAAAAAAJ
 AAAAGAAAAF9fX19fX+8/X19fX19f7z9fX19fX1/vPw==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/CanvasColor_263.mxarray BASE64
+AAFJTQAAAAAOAAAASAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAADAAAAAQAAAAAAAAAJ
+AAAAGAAAAF9fX19fX+8/X19fX19f7z9fX19fX1/vPw==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/CanvasColor_272.mxarray BASE64
+AAFJTQAAAAAOAAAASAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAADAAAAAQAAAAAAAAAJ
+AAAAGAAAAF9fX19fX+8/X19fX19f7z9fX19fX1/vPw==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/CanvasColor_283.mxarray BASE64
+AAFJTQAAAAAOAAAASAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAADAAAAAQAAAAAAAAAJ
+AAAAGAAAAF9fX19fX+8/X19fX19f7z9fX19fX1/vPw==
 __MWOPC_PART_BEGIN__ /simulink/bdmxdata/FrameSettings_246.mxarray BASE64
 AAFJTQAAAAAOAAAAMAAAAAYAAAAIAAAACQIAAAAAAAAFAAAACAAAAAEAAAACAAAAAQAAAAAAAAAC
 AAIAAAAAAA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/FrameSettings_263.mxarray BASE64
+AAFJTQAAAAAOAAAAMAAAAAYAAAAIAAAACQIAAAAAAAAFAAAACAAAAAEAAAACAAAAAQAAAAAAAAAC
+AAIAAAAAAA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/FrameSettings_272.mxarray BASE64
+AAFJTQAAAAAOAAAAMAAAAAYAAAAIAAAACQIAAAAAAAAFAAAACAAAAAEAAAACAAAAAQAAAAAAAAAC
+AAIAAAAAAA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/FrameSettings_283.mxarray BASE64
+AAFJTQAAAAAOAAAAMAAAAAYAAAAIAAAACQIAAAAAAAAFAAAACAAAAAEAAAACAAAAAQAAAAAAAAAC
+AAIAAAAAAA==
 __MWOPC_PART_BEGIN__ /simulink/bdmxdata/NumPorts_246.mxarray BASE64
+AAFJTQAAAAAOAAAAOAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAABAAAAAQAAAAAAAAAJ
+AAAACAAAAAAAAAAAAABA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/NumPorts_263.mxarray BASE64
+AAFJTQAAAAAOAAAAOAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAABAAAAAQAAAAAAAAAJ
+AAAACAAAAAAAAAAAAABA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/NumPorts_272.mxarray BASE64
+AAFJTQAAAAAOAAAAOAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAABAAAAAQAAAAAAAAAJ
+AAAACAAAAAAAAAAAAABA==
+__MWOPC_PART_BEGIN__ /simulink/bdmxdata/NumPorts_283.mxarray BASE64
 AAFJTQAAAAAOAAAAOAAAAAYAAAAIAAAABgAAAAAAAAAFAAAACAAAAAEAAAABAAAAAQAAAAAAAAAJ
 AAAACAAAAAAAAAAAAABA==
 __MWOPC_PART_BEGIN__ /simulink/blockdiagram.xml
@@ -137,32 +178,129 @@ __MWOPC_PART_BEGIN__ /simulink/blockdiagram.xml
 <ModelInformation Version="1.0">
   <Model>
     <P Name="ModelUUID">7c07052d-d3ae-4146-bcb3-315cec0469b9</P>
-    <P Name="InitFcn">mapDir = &apos;C:\Users\Senia\Videos\gitsimu\simulink\bins\osm_map&apos;;
-assert(isfile(fullfile(mapDir, &apos;map.osm&apos;)), &apos;Карта не найдена в %s&apos;, mapDir);
-addpath(mapDir);
-teacherDir = fullfile(fileparts(mapDir), &apos;teacher_model&apos;);
-assert(isfile(fullfile(teacherDir, &apos;f_turning_by_Euler.m&apos;)), ...
-    &apos;Функция f_turning_by_Euler.m не найдена в %s&apos;, teacherDir);
-addpath(teacherDir);
-% GPS на тех же часах, что и модель
-lat = L.(&quot;Latitude (°)&quot;);
-lon = L.(&quot;Longitude (°)&quot;);
-use = ok &amp; isfinite(lat) &amp; isfinite(lon) &amp; t &gt;= 0 &amp; t &lt;= t_run(end);
-tg = t(use);
-lat = lat(use);
-lon = lon(use);
-assert(~isempty(tg), &apos;Нет пригодных GPS-точек в интервале поездки.&apos;);
+    <P Name="InitFcn">%% 1. Пути проекта
+binsDir    = &apos;C:\Users\Senia\Videos\gitsimu\simulink\bins&apos;;
+mapDir     = fullfile(binsDir, &apos;osm_map&apos;);
+teacherDir = fullfile(binsDir, &apos;teacher_model&apos;);
+dataDir    = fullfile(binsDir, &apos;data&apos;, &apos;phone_B_phyphox&apos;);
 
-% Общая система координат: восток и север, метры
+addpath(mapDir, teacherDir);
+
+%% 2. GPS на той же шкале времени, что и гироскоп
+% Время, измерения датчиков и начальные условия БИНС
+ic = load(fullfile(teacherDir, &apos;step6_initial_conditions.mat&apos;), ...
+    &apos;t_run_start&apos;, &apos;t_run&apos;, &apos;a_run&apos;, &apos;w_run&apos;, ...
+    &apos;r0&apos;, &apos;v0&apos;, &apos;theta0&apos;, &apos;psi0&apos;, &apos;gamma0&apos;);
+
+t_run = ic.t_run(:);
+
+% Входы блоков From Workspace
+acc_in  = timeseries(ic.a_run, t_run);
+gyro_in = timeseries(ic.w_run, t_run);
+
+% Входы постоянных блоков на верхнем уровне
+r0     = ic.r0;
+v0     = ic.v0;
+theta0 = ic.theta0;
+gamma0 = ic.gamma0;
+
+% Поправка начального курса, подобранная ранее для этой поездки
+psi0 = ic.psi0 - deg2rad(91.7);
+
+% Смещение гироскопа по первым 60 секундам стоянки
+still = t_run &gt;= 0 &amp; t_run &lt; 60;
+b_w = mean(ic.w_run(still, :), 1);
+
+L = readtable(fullfile(dataDir, &apos;Location.csv&apos;), ...
+              &apos;VariableNamingRule&apos;, &apos;preserve&apos;);
+
+tAll      = L.(&quot;Time (s)&quot;) - ic.t_run_start;
+latAll    = L.(&quot;Latitude (°)&quot;);
+lonAll    = L.(&quot;Longitude (°)&quot;);
+speedAll  = L.(&quot;Velocity (m/s)&quot;);
+courseAll = L.(&quot;Direction (°)&quot;);
+accuracy  = L.(&quot;Horizontal Accuracy (m)&quot;);
+
+if ~isnumeric(speedAll)
+    speedAll = str2double(speedAll);
+end
+if ~isnumeric(courseAll)
+    courseAll = str2double(courseAll);
+end
+
+ok = accuracy &lt; 20 &amp; isfinite(speedAll) &amp; isfinite(courseAll);
+use = ok &amp; isfinite(tAll) &amp; isfinite(latAll) &amp; isfinite(lonAll) ...
+         &amp; tAll &gt;= 0 &amp; tAll &lt;= t_run(end);
+
+tg  = tAll(use);
+lat = latAll(use);
+lon = lonAll(use);
+assert(~isempty(tg), &apos;В интервале поездки нет пригодных GPS-точек.&apos;);
+
+gps_speed = timeseries(speedAll(use), tg);
+
+%% 3. Карта OSM и GPS в общей системе координат
 lat0 = lat(1);
 lon0 = lon(1);
+
 R = read_osm_roads(fullfile(mapDir, &apos;map.osm&apos;), lat0, lon0, 0);
-[gpsE, gpsN] = wgs84_to_enu(lat, lon, 0, lat0, lon0, 0);</P>
+[gpsE, gpsN] = wgs84_to_enu(lat, lon, 0, lat0, lon0, 0);
+
+% Вход существующего блока GPS_Filter: время, восток, север
+gps_filter_in = timeseries([tg(:), gpsE(:), gpsN(:)], tg(:));
+
+% Координаты для блоков Bias, используемых при старте в 280 с
+iStart = find(tg &lt;= 280, 1, &apos;last&apos;);
+assert(~isempty(iStart), &apos;Нет GPS-точки к моменту 280 с.&apos;);
+eastStart  = gpsE(iStart);
+northStart = gpsN(iStart);
+
+%% 4. Данные дорожного графа для RoadTracker
+net = road_network(R);
+
+roadData = [net.x(net.s), net.y(net.s), net.dx, net.dy, ...
+            net.len, net.heading, net.s, net.t, ...
+            net.first(net.t), net.first(net.t + 1) - 1];
+
+%% 5. Обычный старт в 280 с
+start280 = load(fullfile(teacherDir, &apos;road_start_280.mat&apos;), ...
+                &apos;startArc&apos;, &apos;startOffset&apos;);
+roadStart = [start280.startArc, start280.startOffset];
+
+%% 6. Контрольный старт в 545,2 с у узла 1330
+% Выбираем входящее ребро по курсу подъезда около 305 градусов.
+incoming = find(net.t == 1330);
+assert(~isempty(incoming), &apos;В карте не найден подъезд к узлу 1330.&apos;);
+
+angleError = abs(mod(net.heading(incoming) - 305 + 180, 360) - 180);
+[~, best] = min(angleError);
+inArc = incoming(best);
+
+% Ставим машину в конец входящего ребра.
+% Следующий выезд RoadTracker выберет сам по курсу БИНС.
+roadStartTest = [inArc, net.len(inArc)];
+
+fprintf(&apos;Контрольный старт готов: ребро %d, конец в узле %d.\n&apos;, ...
+        inArc, net.t(inArc));
+
+roadFixTest = timeseries( ...
+    [0 0; 4004 3.32; 0 0; 2215 85.66; 0 0], ...
+    [0;   300.3;     300.4; 390.2;     390.3]);
+roadFixTest = setinterpmethod(roadFixTest, &apos;zoh&apos;);
+
+
+% Строки GPS в том же порядке, что и времена tg
+fixes = [tg(:), gpsE(:), gpsN(:), ...
+         speedAll(use), courseAll(use), accuracy(use)];
+
+% До первой GPS-точки индекс равен нулю
+gpsFixIndex = timeseries((0:numel(tg)).&apos;, [0; tg(:)]);
+gpsFixIndex = setinterpmethod(gpsFixIndex, &apos;zoh&apos;);</P>
     <P Name="LastSavedArchitecture">win64</P>
     <ConfigManagerSettings>
       <P Name="ModifiedByFormat">%&lt;Auto&gt;</P>
       <P Name="ModifiedDateFormat">%&lt;Auto&gt;</P>
-      <P Name="ModelVersionFormat">%&lt;AutoIncrement:21.0&gt;</P>
+      <P Name="ModelVersionFormat">%&lt;AutoIncrement:21.11&gt;</P>
     </ConfigManagerSettings>
     <SimulationSettings>
       <P Name="SimulationMode">normal</P>
@@ -204,7 +342,7 @@ __MWOPC_PART_BEGIN__ /simulink/configSet0.xml
         <P Name="Description"/>
         <P Name="Components" Class="double">[]</P>
         <P Name="StartTime">0.0</P>
-        <P Name="StopTime">310</P>
+        <P Name="StopTime">565</P>
         <P Name="AbsTol">auto</P>
         <P Name="AutoScaleAbsTol">on</P>
         <P Name="FixedStep">auto</P>
@@ -1006,8 +1144,8 @@ __MWOPC_PART_BEGIN__ /simulink/hdlParams.xml
 __MWOPC_PART_BEGIN__ /simulink/modelDictionary.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <MF0 version="1.1" defaultPackage="slid" packageUris="http://schema.mathworks.com/mf0/slid/R2023a_20220628">
-  <System type="System" uuid="8b104d6c-10b9-4586-bb47-63822a5eaf4d">
-    <Interface type="Interface" uuid="84b1c52a-dd5f-4612-9b39-f2eceb6b6ea2"/>
+  <System type="System" uuid="f370579a-d5c4-4d66-b7ac-7bf83165748a">
+    <Interface type="Interface" uuid="11b4097a-f0d1-4aef-8dc3-7b81aef790b6"/>
   </System>
 </MF0>
 __MWOPC_PART_BEGIN__ /simulink/plugins/SimscapeModelParametersPlugin.xml
@@ -1024,44 +1162,14 @@ __MWOPC_PART_BEGIN__ /simulink/plugins/sl_paper_props.xml
 &lt;!DOCTYPE boost_serialization&gt;
 &lt;boost_serialization signature=&quot;serialization::archive&quot; version=&quot;19&quot;&gt;
 &lt;sl_paper_props_BlockParamValueTable class_id=&quot;0&quot; tracking_level=&quot;0&quot; version=&quot;0&quot;&gt;
-	&lt;count&gt;6&lt;/count&gt;
+	&lt;count&gt;4&lt;/count&gt;
 	&lt;item_version&gt;0&lt;/item_version&gt;
 	&lt;item class_id=&quot;1&quot; tracking_level=&quot;0&quot; version=&quot;0&quot;&gt;
-		&lt;first&gt;built-in/angles diff&lt;/first&gt;
+		&lt;first&gt;try_bins_model2/BINS1&lt;/first&gt;
 		&lt;second class_id=&quot;2&quot; tracking_level=&quot;0&quot; version=&quot;0&quot;&gt;
 			&lt;count&gt;2&lt;/count&gt;
 			&lt;item_version&gt;0&lt;/item_version&gt;
 			&lt;item class_id=&quot;3&quot; tracking_level=&quot;0&quot; version=&quot;0&quot;&gt;
-				&lt;first&gt;PaperUnits&lt;/first&gt;
-				&lt;second&gt;centimeters&lt;/second&gt;
-			&lt;/item&gt;
-			&lt;item&gt;
-				&lt;first&gt;TiledPaperMargins&lt;/first&gt;
-				&lt;second&gt;[1.270000, 1.270000, 1.270000, 1.270000]&lt;/second&gt;
-			&lt;/item&gt;
-		&lt;/second&gt;
-	&lt;/item&gt;
-	&lt;item&gt;
-		&lt;first&gt;built-in/angles diff1&lt;/first&gt;
-		&lt;second&gt;
-			&lt;count&gt;2&lt;/count&gt;
-			&lt;item_version&gt;0&lt;/item_version&gt;
-			&lt;item&gt;
-				&lt;first&gt;PaperUnits&lt;/first&gt;
-				&lt;second&gt;centimeters&lt;/second&gt;
-			&lt;/item&gt;
-			&lt;item&gt;
-				&lt;first&gt;TiledPaperMargins&lt;/first&gt;
-				&lt;second&gt;[1.270000, 1.270000, 1.270000, 1.270000]&lt;/second&gt;
-			&lt;/item&gt;
-		&lt;/second&gt;
-	&lt;/item&gt;
-	&lt;item&gt;
-		&lt;first&gt;try_bins_model2/BINS1&lt;/first&gt;
-		&lt;second&gt;
-			&lt;count&gt;2&lt;/count&gt;
-			&lt;item_version&gt;0&lt;/item_version&gt;
-			&lt;item&gt;
 				&lt;first&gt;PaperUnits&lt;/first&gt;
 				&lt;second&gt;centimeters&lt;/second&gt;
 			&lt;/item&gt;
@@ -1174,6 +1282,26 @@ __MWOPC_PART_BEGIN__ /simulink/ScheduleCore.xml
             </rateSpec>
             <sti>1</sti>
           </rates>
+          <rates type="sltp.mm.core.Rate" uuid="e9e6b38b-41da-4037-8085-f58fe71f7093">
+            <annotation>D1</annotation>
+            <color>-12240129</color>
+            <hasBlocks>true</hasBlocks>
+            <rateIndex>2</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <period>.01</period>
+            </rateSpec>
+            <sti>2</sti>
+          </rates>
+          <rates type="sltp.mm.core.Rate" uuid="6b737935-151f-4c26-b151-5b1c18cd51f4">
+            <annotation>D2</annotation>
+            <color>986198527</color>
+            <hasBlocks>true</hasBlocks>
+            <rateIndex>3</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <period>.1</period>
+            </rateSpec>
+            <sti>3</sti>
+          </rates>
         </tasks>
       </subgraph>
     </rootTask>
@@ -1197,6 +1325,18 @@ __MWOPC_PART_BEGIN__ /simulink/ScheduleEditor.xml
           <hasBlocks>true</hasBlocks>
           <rate>[0, 1]</rate>
           <title>FiM</title>
+        </rates>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#ff453a</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>0.01</rate>
+          <title>D1</title>
+        </rates>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#3ac831</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>0.1</rate>
+          <title>D2</title>
         </rates>
         <title>Cont</title>
         <type>base</type>
@@ -1232,29 +1372,34 @@ __MWOPC_PART_BEGIN__ /simulink/ScheduleEditor.xml
 __MWOPC_PART_BEGIN__ /simulink/stateflow/_rels/machine.xml.rels
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
-  <Relationship Id="chart_18" Target="chart_18.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
-  <Relationship Id="chart_26" Target="chart_26.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_15" Target="chart_15.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_24" Target="chart_24.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
   <Relationship Id="chart_33" Target="chart_33.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
-  <Relationship Id="chart_9" Target="chart_9.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_42" Target="chart_42.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_57" Target="chart_57.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_70" Target="chart_70.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_83" Target="chart_83.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_91" Target="chart_91.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
+  <Relationship Id="chart_98" Target="chart_98.xml" Type="http://schemas.mathworks.com/simulinkModel/2018/relationships/stateflowMachine"/>
 </Relationships>
 
-__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_18.xml
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_15.xml
 <?xml version="1.0" encoding="utf-8"?>
-<chart id="18">
-  <P Name="name">BINS1/Turning equations</P>
-  <P Name="windowPosition">[365 -26.25 230 645]</P>
-  <P Name="viewLimits">[0 176.897 0 354.828]</P>
-  <P Name="screen">[1 1 1440 900 1.333333333333333]</P>
-  <P Name="viewObj">18</P>
+<chart id="15">
+  <P Name="name">MATLAB Function</P>
+  <P Name="windowPosition">[422 539.941 189 413]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
+  <P Name="viewObj">15</P>
   <P Name="visible">1</P>
   <subviewS/>
-  <P Name="ssIdHighWaterMark">6</P>
+  <P Name="ssIdHighWaterMark">7</P>
   <P Name="decomposition">CLUSTER_CHART</P>
   <P Name="type">EML_CHART</P>
-  <P Name="chartFileNumber">10</P>
+  <P Name="chartFileNumber">1</P>
   <P Name="disableImplicitCasting">1</P>
   <eml>
-    <P Name="name">fcn</P>
+    <P Name="name">groundVelocity</P>
   </eml>
   <Children>
     <state SSID="1">
@@ -1262,22 +1407,20 @@ __MWOPC_PART_BEGIN__ /simulink/stateflow/chart_18.xml
       <P Name="position">[18 64.5 118 66]</P>
       <P Name="fontSize">12</P>
       <P Name="superState">SUBCHART</P>
-      <P Name="subviewer">18</P>
+      <P Name="subviewer">15</P>
       <P Name="type">FUNC_STATE</P>
       <P Name="decomposition">CLUSTER_STATE</P>
       <eml>
         <P Name="isEML">1</P>
-        <P Name="script">function dv_dt = fcn(v, w)
-%#codegen
-
-    dv_dt = f_turning_by_Euler(v, w);
-    
-end
-</P>
-        <P Name="vectorOutputs1D">1</P>
+        <P Name="script">function [vEast, vNorth] = groundVelocity(speed, course)
+% speed  — скорость GPS, м/с
+% course — курс от севера по часовой стрелке, рад
+vEast  = speed * sin(course);
+vNorth = speed * cos(course);
+end</P>
       </eml>
     </state>
-    <data SSID="4" name="v">
+    <data SSID="4" name="speed">
       <P Name="scope">INPUT_DATA</P>
       <props>
         <array>
@@ -1294,7 +1437,7 @@ end
       </props>
       <P Name="dataType">Inherit: Same as Simulink</P>
     </data>
-    <data SSID="5" name="dv_dt">
+    <data SSID="5" name="vEast">
       <P Name="scope">OUTPUT_DATA</P>
       <props>
         <array>
@@ -1312,7 +1455,7 @@ end
       </props>
       <P Name="dataType">Inherit: Same as Simulink</P>
     </data>
-    <data SSID="6" name="w">
+    <data SSID="6" name="course">
       <P Name="scope">INPUT_DATA</P>
       <props>
         <array>
@@ -1332,88 +1475,7 @@ end
       </props>
       <P Name="dataType">Inherit: Same as Simulink</P>
     </data>
-    <transition SSID="2">
-      <P Name="labelString">{eML_blk_kernel();}</P>
-      <P Name="labelPosition">[40.125 31.875 102.281 14.91]</P>
-      <P Name="fontSize">12</P>
-      <src>
-        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
-      </src>
-      <dst>
-        <P Name="SSID">3</P>
-        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
-      </dst>
-      <P Name="midPoint">[23.5747 24.9468]</P>
-      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
-      <P Name="subviewer">18</P>
-      <P Name="drawStyle">SMART</P>
-      <slide>
-        <P Name="sticky">BOTH_STICK</P>
-      </slide>
-      <P Name="executionOrder">1</P>
-    </transition>
-    <junction SSID="3">
-      <P Name="position">[23.5747 49.5747 7]</P>
-      <P Name="subviewer">18</P>
-      <P Name="type">CONNECTIVE_JUNCTION</P>
-    </junction>
-  </Children>
-</chart>
-
-__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_26.xml
-<?xml version="1.0" encoding="utf-8"?>
-<chart id="26">
-  <P Name="name">BINS1/calc rotation matrix</P>
-  <P Name="windowPosition">[352.761 488.141 161 328]</P>
-  <P Name="viewLimits">[0 156.75 0 153.75]</P>
-  <P Name="screen">[1 1 1280 1024 1.000677131425054]</P>
-  <P Name="viewObj">26</P>
-  <P Name="ssIdHighWaterMark">6</P>
-  <P Name="decomposition">CLUSTER_CHART</P>
-  <P Name="type">EML_CHART</P>
-  <P Name="chartFileNumber">11</P>
-  <P Name="disableImplicitCasting">1</P>
-  <eml>
-    <P Name="name">fcn</P>
-  </eml>
-  <Children>
-    <state SSID="1">
-      <P Name="labelString">eML_blk_kernel()</P>
-      <P Name="position">[18 64.5 118 66]</P>
-      <P Name="fontSize">12</P>
-      <P Name="superState">SUBCHART</P>
-      <P Name="subviewer">26</P>
-      <P Name="type">FUNC_STATE</P>
-      <P Name="decomposition">CLUSTER_STATE</P>
-      <eml>
-        <P Name="isEML">1</P>
-        <P Name="script">function T_ba = fcn(u)
-%#codegen
-
-T_ba = f_calc_turn_matrix_from_angles(u);</P>
-        <P Name="editorLayout" Class="double">Matrix(4,1)
-[10.0, 5.0, 700.0, 500.0]</P>
-        <P Name="vectorOutputs1D">1</P>
-      </eml>
-    </state>
-    <data SSID="4" name="u">
-      <P Name="scope">INPUT_DATA</P>
-      <props>
-        <array>
-          <P Name="size">-1</P>
-        </array>
-        <type>
-          <P Name="method">SF_INHERITED_TYPE</P>
-          <P Name="primitive">SF_DOUBLE_TYPE</P>
-        </type>
-        <P Name="complexity">SF_COMPLEX_INHERITED</P>
-        <unit>
-          <P Name="name">inherit</P>
-        </unit>
-      </props>
-      <P Name="dataType">Inherit: Same as Simulink</P>
-    </data>
-    <data SSID="5" name="T_ba">
+    <data SSID="7" name="vNorth">
       <P Name="scope">OUTPUT_DATA</P>
       <props>
         <array>
@@ -1422,6 +1484,8 @@ T_ba = f_calc_turn_matrix_from_angles(u);</P>
         <type>
           <P Name="method">SF_INHERITED_TYPE</P>
           <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
         </type>
         <P Name="complexity">SF_COMPLEX_INHERITED</P>
         <P Name="frame">SF_FRAME_NO</P>
@@ -1433,7 +1497,7 @@ T_ba = f_calc_turn_matrix_from_angles(u);</P>
     </data>
     <transition SSID="2">
       <P Name="labelString">{eML_blk_kernel();}</P>
-      <P Name="labelPosition">[36.125 25.875 102.544 14.964]</P>
+      <P Name="labelPosition">[28.125 13.875 102.544 14.964]</P>
       <P Name="fontSize">12</P>
       <src>
         <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
@@ -1444,7 +1508,7 @@ T_ba = f_calc_turn_matrix_from_angles(u);</P>
       </dst>
       <P Name="midPoint">[23.5747 24.9468]</P>
       <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
-      <P Name="subviewer">26</P>
+      <P Name="subviewer">15</P>
       <P Name="drawStyle">SMART</P>
       <slide>
         <P Name="sticky">BOTH_STICK</P>
@@ -1453,124 +1517,20 @@ T_ba = f_calc_turn_matrix_from_angles(u);</P>
     </transition>
     <junction SSID="3">
       <P Name="position">[23.5747 49.5747 7]</P>
-      <P Name="subviewer">26</P>
+      <P Name="subviewer">15</P>
       <P Name="type">CONNECTIVE_JUNCTION</P>
     </junction>
   </Children>
 </chart>
 
-__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_33.xml
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_24.xml
 <?xml version="1.0" encoding="utf-8"?>
-<chart id="33">
-  <P Name="name">BINS1/normalize angles</P>
-  <P Name="windowPosition">[319 49.75 160 569]</P>
-  <P Name="viewLimits">[0 124.759 0 297.724]</P>
-  <P Name="screen">[1 1 1440 900 1.333333333333333]</P>
-  <P Name="viewObj">33</P>
-  <P Name="ssIdHighWaterMark">5</P>
-  <P Name="decomposition">CLUSTER_CHART</P>
-  <P Name="type">EML_CHART</P>
-  <P Name="chartFileNumber">12</P>
-  <P Name="disableImplicitCasting">1</P>
-  <eml>
-    <P Name="name">fcn</P>
-  </eml>
-  <Children>
-    <state SSID="1">
-      <P Name="labelString">eML_blk_kernel()</P>
-      <P Name="position">[18 64.5 118 66]</P>
-      <P Name="fontSize">12</P>
-      <P Name="superState">SUBCHART</P>
-      <P Name="subviewer">33</P>
-      <P Name="type">FUNC_STATE</P>
-      <P Name="decomposition">CLUSTER_STATE</P>
-      <eml>
-        <P Name="isEML">1</P>
-        <P Name="script">function y = fcn(u)
-%#codegen
-y = u;
-for i=1:length(y)
-    y(i)=f_normalize_angle(u(i));
-end
-    </P>
-        <P Name="editorLayout" Class="double">Matrix(4,1)
-[10.0, 5.0, 700.0, 500.0]</P>
-        <P Name="vectorOutputs1D">1</P>
-      </eml>
-    </state>
-    <data SSID="4" name="u">
-      <P Name="scope">INPUT_DATA</P>
-      <props>
-        <array>
-          <P Name="size">-1</P>
-        </array>
-        <type>
-          <P Name="method">SF_INHERITED_TYPE</P>
-          <P Name="primitive">SF_DOUBLE_TYPE</P>
-        </type>
-        <P Name="complexity">SF_COMPLEX_INHERITED</P>
-        <unit>
-          <P Name="name">inherit</P>
-        </unit>
-      </props>
-      <P Name="dataType">Inherit: Same as Simulink</P>
-    </data>
-    <data SSID="5" name="y">
-      <P Name="scope">OUTPUT_DATA</P>
-      <props>
-        <array>
-          <P Name="size">-1</P>
-        </array>
-        <type>
-          <P Name="method">SF_INHERITED_TYPE</P>
-          <P Name="primitive">SF_DOUBLE_TYPE</P>
-        </type>
-        <P Name="complexity">SF_COMPLEX_INHERITED</P>
-        <P Name="frame">SF_FRAME_NO</P>
-        <unit>
-          <P Name="name">inherit</P>
-        </unit>
-      </props>
-      <P Name="dataType">Inherit: Same as Simulink</P>
-    </data>
-    <transition SSID="2">
-      <P Name="labelString">{eML_blk_kernel();}</P>
-      <P Name="labelPosition">[40.125 31.875 102.281 14.91]</P>
-      <P Name="fontSize">12</P>
-      <src>
-        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
-      </src>
-      <dst>
-        <P Name="SSID">3</P>
-        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
-      </dst>
-      <P Name="midPoint">[23.5747 24.9468]</P>
-      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
-      <P Name="subviewer">33</P>
-      <P Name="drawStyle">SMART</P>
-      <slide>
-        <P Name="sticky">BOTH_STICK</P>
-      </slide>
-      <P Name="executionOrder">1</P>
-    </transition>
-    <junction SSID="3">
-      <P Name="position">[23.5747 49.5747 7]</P>
-      <P Name="subviewer">33</P>
-      <P Name="type">CONNECTIVE_JUNCTION</P>
-    </junction>
-  </Children>
-</chart>
-
-__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_9.xml
-<?xml version="1.0" encoding="utf-8"?>
-<chart id="9">
+<chart id="24">
   <P Name="name">BINS1/Tilt correction</P>
   <P Name="windowPosition">[422 539.941 189 413]</P>
   <P Name="viewLimits">[0 156.75 0 153.75]</P>
   <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
-  <P Name="viewObj">9</P>
-  <P Name="visible">1</P>
-  <subviewS/>
+  <P Name="viewObj">24</P>
   <P Name="ssIdHighWaterMark">7</P>
   <P Name="decomposition">CLUSTER_CHART</P>
   <P Name="type">EML_CHART</P>
@@ -1585,7 +1545,7 @@ __MWOPC_PART_BEGIN__ /simulink/stateflow/chart_9.xml
       <P Name="position">[18 64.5 118 66]</P>
       <P Name="fontSize">12</P>
       <P Name="superState">SUBCHART</P>
-      <P Name="subviewer">9</P>
+      <P Name="subviewer">24</P>
       <P Name="type">FUNC_STATE</P>
       <P Name="decomposition">CLUSTER_STATE</P>
       <eml>
@@ -1704,7 +1664,7 @@ end</P>
       </dst>
       <P Name="midPoint">[23.5747 24.9468]</P>
       <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
-      <P Name="subviewer">9</P>
+      <P Name="subviewer">24</P>
       <P Name="drawStyle">SMART</P>
       <slide>
         <P Name="sticky">BOTH_STICK</P>
@@ -1713,7 +1673,1461 @@ end</P>
     </transition>
     <junction SSID="3">
       <P Name="position">[23.5747 49.5747 7]</P>
-      <P Name="subviewer">9</P>
+      <P Name="subviewer">24</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_33.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="33">
+  <P Name="name">MATLAB Function1</P>
+  <P Name="windowPosition">[422 539.941 189 413]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
+  <P Name="viewObj">33</P>
+  <P Name="visible">1</P>
+  <subviewS/>
+  <P Name="ssIdHighWaterMark">7</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="updateMethod">DISCRETE</P>
+  <P Name="sampleTime">0.1</P>
+  <P Name="chartFileNumber">3</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">GPS_Filter</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">33</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function [Eclean, Nclean, jump] = GPS_Filter(u)
+% u = [время GPS, восток в метрах, север в метрах]
+
+persistent lastT goodT goodE goodN prevE prevN pending
+persistent outE outN outJump
+
+t = u(1);
+E = u(2);
+N = u(3);
+
+if isempty(lastT)
+    lastT = -Inf;
+    goodT = -Inf;
+    goodE = 0;
+    goodN = 0;
+    prevE = 0;
+    prevN = 0;
+    pending = false;
+    outE = NaN;
+    outN = NaN;
+    outJump = false;
+end
+
+% Simulink может вызывать блок много раз между двумя измерениями GPS.
+if isfinite(t) &amp;&amp; t &gt; lastT &amp;&amp; isfinite(E) &amp;&amp; isfinite(N)
+    vmax = 55;     % м/с, около 200 км/ч
+    margin = 10;   % м, запас на погрешность координат
+
+    fromGood = hypot(E - goodE, N - goodN);
+    fitsGood = fromGood &lt;= vmax * (t - goodT) + margin;
+
+    % После скачка проверяем, согласуется ли новая точка с предыдущей.
+    fitsNewTrack = pending &amp;&amp; ...
+        hypot(E - prevE, N - prevN) &lt;= vmax * (t - lastT) + margin;
+
+    if ~isfinite(goodT) || fitsGood || fitsNewTrack
+        goodT = t;
+        goodE = E;
+        goodN = N;
+        outE = E;
+        outN = N;
+        outJump = false;
+        pending = false;
+    else
+        % NaN разрывает линию при построении трека в MATLAB.
+        outE = NaN;
+        outN = NaN;
+        outJump = true;
+        pending = true;
+    end
+
+    prevE = E;
+    prevN = N;
+    lastT = t;
+end
+
+Eclean = outE;
+Nclean = outN;
+jump = outJump;
+end</P>
+      </eml>
+    </state>
+    <data SSID="4" name="u">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="Eclean">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="6" name="Nclean">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="7" name="jump">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[28.125 13.875 102.544 14.964]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">33</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">33</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_42.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="42">
+  <P Name="name">RoadTracker</P>
+  <P Name="windowPosition">[422 539.941 189 413]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
+  <P Name="viewObj">42</P>
+  <P Name="visible">1</P>
+  <subviewS/>
+  <P Name="ssIdHighWaterMark">13</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="updateMethod">DISCRETE</P>
+  <P Name="sampleTime">0.1</P>
+  <P Name="chartFileNumber">4</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">RoadTracker</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">42</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">
+function [east, north, arcID, lastNode] = RoadTracker(speed, course, run, roads, start, fixState)
+% speed — м/с, course — радианы от севера по часовой
+% стрелкемммммммммммммммм
+% Шаг блока — 0.1 с
+
+persistent arc offset prevSpeed started node waitTicks
+
+if isempty(arc)
+    arc = start(1);
+    offset = start(2);
+    prevSpeed = 0;
+    started = false;
+    node = 0;
+waitTicks = 0;
+end
+
+v = max(0, speed);
+
+if run == 0
+    arc = start(1);
+    offset = start(2);
+    prevSpeed = v;
+    started = false;
+    node = 0;
+waitTicks = 0;
+elseif ~started
+    % В момент 280 с машина находится точно в стартовой точке
+    started = true;
+    prevSpeed = v;
+else
+    offset = offset + 0.5 * (prevSpeed + v) * 0.1;
+    prevSpeed = v;
+
+    while offset &gt;= roads(arc,5)
+        fromNode = roads(arc,7);
+nextNode = roads(arc,8);
+
+% Контрольный тест: 15 шагов по 0,1 с перед выбором в узле 119
+if nextNode == 119 &amp;&amp; waitTicks &lt; 15
+    waitTicks = waitTicks + 1;
+    break
+end
+
+waitTicks = 0;
+node = nextNode;
+        bestArc = 0;
+        bestError = inf;
+
+        % Перебираем только выезды из достигнутого узла
+        for k = roads(arc,9):roads(arc,10)
+            if roads(k,8) ~= fromNode
+                err = abs(mod(roads(k,6) - course*180/pi + 180, 360) - 180);
+                if err &lt; bestError
+                    bestError = err;
+                    bestArc = k;
+                end
+            end
+        end
+
+        if bestArc == 0
+            % На этом тестовом участке разворот не предусмотрен
+            offset = roads(arc,5);
+            break
+        end
+
+        offset = offset - roads(arc,5);
+        arc = bestArc;
+    end
+end
+% Одноразовая коррекция: новое ребро и расстояние от его начала
+if fixState(1) &gt; 0
+    gpsArc = fixState(1);
+    gpsOffset = fixState(2);
+
+    if gpsArc == arc
+        % На одном ребре оба смещения отсчитываются от одного начала
+        offset = offset + 0.5 * (gpsOffset - offset);
+    else
+        % Две ранее проверенные межрёберные привязки
+        arc = gpsArc;
+        offset = gpsOffset;
+    end
+end
+fraction = min(offset / roads(arc,5), 1);
+east  = roads(arc,1) + fraction * roads(arc,3);
+north = roads(arc,2) + fraction * roads(arc,4);
+arcID = arc;
+lastNode = node;
+end</P>
+      </eml>
+    </state>
+    <data SSID="4" name="speed">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="east">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="6" name="course">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="7" name="run">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="8" name="roads">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="9" name="start">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="10" name="north">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="11" name="arcID">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="12" name="lastNode">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="13" name="fixState">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[28.125 13.875 102.544 14.964]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">42</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">42</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_57.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="57">
+  <P Name="name">MATLAB Function2</P>
+  <P Name="windowPosition">[422 539.941 189 413]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
+  <P Name="viewObj">57</P>
+  <P Name="visible">1</P>
+  <subviewS/>
+  <P Name="ssIdHighWaterMark">11</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="updateMethod">DISCRETE</P>
+  <P Name="sampleTime">0.1</P>
+  <P Name="chartFileNumber">5</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">RoadFixCandidate</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">57</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function [fixCmd, ahead_m] = RoadFixCandidate(match, arcID, east, north, roads, fixes)
+% fixCmd = [номер ребра, смещение GPS от начала ребра в метрах]
+persistent lastIndex streak sent
+
+if isempty(lastIndex)
+    lastIndex = 0;
+    streak = 0;
+    sent = false;
+end
+
+fixCmd = [0, 0];
+ahead_m = 0;
+
+% Один раз обрабатываем каждое новое измерение GPS.
+idx = match(1);
+if idx &lt; 1 || idx &gt; size(fixes,1) || idx == lastIndex || sent
+    return
+end
+
+if lastIndex &gt; 0
+    dt = fixes(idx,1) - fixes(lastIndex,1);
+    if idx ~= lastIndex + 1 || dt &lt;= 0 || dt &gt; 2.5
+        streak = 0;
+    end
+end
+lastIndex = idx;
+
+arc = match(2);
+if match(4) ~= 1 || arc &lt; 1 || arc &gt; size(roads,1)
+    streak = 0;
+    return
+end
+streak = streak + 1;
+
+% В этом прогоне проверяем одну поправку на участке после 565 с.
+if fixes(idx,1) &lt; 565 || streak &lt; 3 || arc ~= arcID
+    return
+end
+
+x0 = roads(arc,1);
+y0 = roads(arc,2);
+dx = roads(arc,3);
+dy = roads(arc,4);
+len = roads(arc,5);
+
+frac = match(3);
+gpsOffset = frac * len;
+modelOffset = ((east - x0)*dx + (north - y0)*dy) / len;
+ahead_m = gpsOffset - modelOffset;
+
+% Расстояние от исходной GPS-точки до её проекции на дорогу.
+cross_m = hypot(fixes(idx,2) - (x0 + frac*dx), ...
+                fixes(idx,3) - (y0 + frac*dy));
+
+if ahead_m &gt;= 20 &amp;&amp; cross_m &lt;= 5
+    fixCmd = [arc, gpsOffset];
+    sent = true;
+end
+end
+</P>
+      </eml>
+    </state>
+    <data SSID="4" name="match">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="fixCmd">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="6" name="arcID">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="7" name="east">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="8" name="north">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="9" name="roads">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="10" name="fixes">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="11" name="ahead_m">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[28.125 13.875 102.544 14.964]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">57</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">57</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_70.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="70">
+  <P Name="name">MATLAB Function3</P>
+  <P Name="windowPosition">[422 539.941 189 413]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 3600 1200 1.180555555555556]</P>
+  <P Name="viewObj">70</P>
+  <P Name="visible">1</P>
+  <subviewS/>
+  <P Name="ssIdHighWaterMark">11</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="updateMethod">DISCRETE</P>
+  <P Name="sampleTime">0.1</P>
+  <P Name="chartFileNumber">6</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">RoadFixAfterJump</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">70</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function fixCmd = RoadFixAfterJump(match, arcID, east, north, run, roads, fixes)
+persistent lastIdx armed goodSteps
+if isempty(lastIdx)
+    lastIdx = 0;
+    armed = false;
+    goodSteps = 0;
+end
+
+fixCmd = [0, 0];
+idx = match(1);
+if idx &lt; 1 || idx &gt; size(fixes,1) || idx == lastIdx
+    return
+end
+
+prev = lastIdx;
+lastIdx = idx;
+if run == 0 || prev &lt; 1 || idx ~= prev + 1
+    armed = false;
+    goodSteps = 0;
+    return
+end
+
+dt = fixes(idx,1) - fixes(prev,1);
+if dt &lt;= 0 || dt &gt; 2.5
+    armed = false;
+    goodSteps = 0;
+    return
+end
+
+step = hypot(fixes(idx,2) - fixes(prev,2), fixes(idx,3) - fixes(prev,3));
+if step &gt; 55*dt + 10
+    armed = true;
+    goodSteps = 0;
+    return
+end
+if ~armed
+    return
+end
+
+gpsArc = match(2);
+if match(4) ~= 1 || gpsArc &lt; 1 || gpsArc &gt; size(roads,1)
+    armed = false;
+    return
+end
+
+% Проверяем расстояние от GPS-точки до её проекции на ребро.
+frac = match(3);
+projE = roads(gpsArc,1) + frac*roads(gpsArc,3);
+projN = roads(gpsArc,2) + frac*roads(gpsArc,4);
+if hypot(fixes(idx,2) - projE, fixes(idx,3) - projN) &gt; 5
+    armed = false;
+    return
+end
+
+goodSteps = goodSteps + 1;
+if goodSteps &lt; 2
+    return
+end
+armed = false;  % одна попытка коррекции на один скачок
+
+if arcID &lt; 1 || arcID &gt; size(roads,1)
+    return
+end
+arc = arcID;
+len = roads(arc,5);
+sModel = ((east  - roads(arc,1))*roads(arc,3) + ...
+          (north - roads(arc,2))*roads(arc,4)) / len;
+sModel = min(len, max(0, sModel));
+gpsOffset = frac * roads(gpsArc,5);
+
+% Идём вперёд до GPS-ребра. На развилке прекращаем поиск.
+forward = -sModel;
+while arc ~= gpsArc
+    forward = forward + roads(arc,5);
+    if forward &gt; 80
+        return
+    end
+
+    next = 0;
+    for j = roads(arc,9):roads(arc,10)
+        if roads(j,8) == roads(arc,7)
+            continue  % обратное ребро
+        end
+        if next ~= 0
+            return    % есть два возможных выезда
+        end
+        next = j;
+    end
+    if next == 0
+        return
+    end
+    arc = next;
+end
+
+forward = forward + gpsOffset;
+if forward &gt;= 20 &amp;&amp; forward &lt;= 80
+    fixCmd = [gpsArc, gpsOffset];
+end
+end</P>
+      </eml>
+    </state>
+    <data SSID="4" name="match">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="fixCmd">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="6" name="arcID">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="7" name="east">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="8" name="north">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="9" name="run">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="10" name="roads">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="11" name="fixes">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[28.125 13.875 102.544 14.964]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">70</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">70</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_83.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="83">
+  <P Name="name">BINS1/Turning equations</P>
+  <P Name="windowPosition">[365 -26.25 230 645]</P>
+  <P Name="viewLimits">[0 176.897 0 354.828]</P>
+  <P Name="screen">[1 1 1440 900 1.333333333333333]</P>
+  <P Name="viewObj">83</P>
+  <P Name="ssIdHighWaterMark">6</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="chartFileNumber">10</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">fcn</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">83</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function dv_dt = fcn(v, w)
+%#codegen
+
+    dv_dt = f_turning_by_Euler(v, w);
+    
+end
+</P>
+        <P Name="vectorOutputs1D">1</P>
+      </eml>
+    </state>
+    <data SSID="4" name="v">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="dv_dt">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="6" name="w">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+          <P Name="isSigned">1</P>
+          <P Name="wordLength">16</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[40.125 31.875 102.281 14.91]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">83</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">83</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_91.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="91">
+  <P Name="name">BINS1/calc rotation matrix</P>
+  <P Name="windowPosition">[352.761 488.141 161 328]</P>
+  <P Name="viewLimits">[0 156.75 0 153.75]</P>
+  <P Name="screen">[1 1 1280 1024 1.000677131425054]</P>
+  <P Name="viewObj">91</P>
+  <P Name="ssIdHighWaterMark">6</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="chartFileNumber">11</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">fcn</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">91</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function T_ba = fcn(u)
+%#codegen
+
+T_ba = f_calc_turn_matrix_from_angles(u);</P>
+        <P Name="editorLayout" Class="double">Matrix(4,1)
+[10.0, 5.0, 700.0, 500.0]</P>
+        <P Name="vectorOutputs1D">1</P>
+      </eml>
+    </state>
+    <data SSID="4" name="u">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="T_ba">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[36.125 25.875 102.544 14.964]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">91</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">91</P>
+      <P Name="type">CONNECTIVE_JUNCTION</P>
+    </junction>
+  </Children>
+</chart>
+
+__MWOPC_PART_BEGIN__ /simulink/stateflow/chart_98.xml
+<?xml version="1.0" encoding="utf-8"?>
+<chart id="98">
+  <P Name="name">BINS1/normalize angles</P>
+  <P Name="windowPosition">[319 49.75 160 569]</P>
+  <P Name="viewLimits">[0 124.759 0 297.724]</P>
+  <P Name="screen">[1 1 1440 900 1.333333333333333]</P>
+  <P Name="viewObj">98</P>
+  <P Name="ssIdHighWaterMark">5</P>
+  <P Name="decomposition">CLUSTER_CHART</P>
+  <P Name="type">EML_CHART</P>
+  <P Name="chartFileNumber">12</P>
+  <P Name="disableImplicitCasting">1</P>
+  <eml>
+    <P Name="name">fcn</P>
+  </eml>
+  <Children>
+    <state SSID="1">
+      <P Name="labelString">eML_blk_kernel()</P>
+      <P Name="position">[18 64.5 118 66]</P>
+      <P Name="fontSize">12</P>
+      <P Name="superState">SUBCHART</P>
+      <P Name="subviewer">98</P>
+      <P Name="type">FUNC_STATE</P>
+      <P Name="decomposition">CLUSTER_STATE</P>
+      <eml>
+        <P Name="isEML">1</P>
+        <P Name="script">function y = fcn(u)
+%#codegen
+y = u;
+for i=1:length(y)
+    y(i)=f_normalize_angle(u(i));
+end
+    </P>
+        <P Name="editorLayout" Class="double">Matrix(4,1)
+[10.0, 5.0, 700.0, 500.0]</P>
+        <P Name="vectorOutputs1D">1</P>
+      </eml>
+    </state>
+    <data SSID="4" name="u">
+      <P Name="scope">INPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <data SSID="5" name="y">
+      <P Name="scope">OUTPUT_DATA</P>
+      <props>
+        <array>
+          <P Name="size">-1</P>
+        </array>
+        <type>
+          <P Name="method">SF_INHERITED_TYPE</P>
+          <P Name="primitive">SF_DOUBLE_TYPE</P>
+        </type>
+        <P Name="complexity">SF_COMPLEX_INHERITED</P>
+        <P Name="frame">SF_FRAME_NO</P>
+        <unit>
+          <P Name="name">inherit</P>
+        </unit>
+      </props>
+      <P Name="dataType">Inherit: Same as Simulink</P>
+    </data>
+    <transition SSID="2">
+      <P Name="labelString">{eML_blk_kernel();}</P>
+      <P Name="labelPosition">[40.125 31.875 102.281 14.91]</P>
+      <P Name="fontSize">12</P>
+      <src>
+        <P Name="intersection">[0 0 1 0 23.5747 14.625 0 0]</P>
+      </src>
+      <dst>
+        <P Name="SSID">3</P>
+        <P Name="intersection">[1 0 -1 0 23.5747 42.5747 0 0]</P>
+      </dst>
+      <P Name="midPoint">[23.5747 24.9468]</P>
+      <P Name="dataLimits">[21.175 25.975 14.625 42.575]</P>
+      <P Name="subviewer">98</P>
+      <P Name="drawStyle">SMART</P>
+      <slide>
+        <P Name="sticky">BOTH_STICK</P>
+      </slide>
+      <P Name="executionOrder">1</P>
+    </transition>
+    <junction SSID="3">
+      <P Name="position">[23.5747 49.5747 7]</P>
+      <P Name="subviewer">98</P>
       <P Name="type">CONNECTIVE_JUNCTION</P>
     </junction>
   </Children>
@@ -1722,37 +3136,67 @@ end</P>
 __MWOPC_PART_BEGIN__ /simulink/stateflow/machine.xml
 <?xml version="1.0" encoding="utf-8"?>
 <Stateflow>
-  <machine id="8">
+  <machine id="14">
     <P Name="sfVersion">80000101</P>
     <Children>
-      <target id="40" name="sfun">
+      <target id="105" name="sfun">
         <P Name="description">Default Simulink S-Function Target.</P>
       </target>
-      <chart Ref="chart_9"/>
-      <chart Ref="chart_18"/>
-      <chart Ref="chart_26"/>
+      <chart Ref="chart_15"/>
+      <chart Ref="chart_24"/>
       <chart Ref="chart_33"/>
+      <chart Ref="chart_42"/>
+      <chart Ref="chart_57"/>
+      <chart Ref="chart_70"/>
+      <chart Ref="chart_83"/>
+      <chart Ref="chart_91"/>
+      <chart Ref="chart_98"/>
     </Children>
   </machine>
-  <instance id="17">
-    <P Name="machine">8</P>
-    <P Name="name">BINS1/Tilt correction</P>
-    <P Name="chart">9</P>
-  </instance>
-  <instance id="25">
-    <P Name="machine">8</P>
-    <P Name="name">BINS1/Turning equations</P>
-    <P Name="chart">18</P>
+  <instance id="23">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function</P>
+    <P Name="chart">15</P>
   </instance>
   <instance id="32">
-    <P Name="machine">8</P>
-    <P Name="name">BINS1/calc rotation matrix</P>
-    <P Name="chart">26</P>
+    <P Name="machine">14</P>
+    <P Name="name">BINS1/Tilt correction</P>
+    <P Name="chart">24</P>
   </instance>
-  <instance id="39">
-    <P Name="machine">8</P>
-    <P Name="name">BINS1/normalize angles</P>
+  <instance id="41">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function1</P>
     <P Name="chart">33</P>
+  </instance>
+  <instance id="56">
+    <P Name="machine">14</P>
+    <P Name="name">RoadTracker</P>
+    <P Name="chart">42</P>
+  </instance>
+  <instance id="69">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function2</P>
+    <P Name="chart">57</P>
+  </instance>
+  <instance id="82">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function3</P>
+    <P Name="chart">70</P>
+  </instance>
+  <instance id="90">
+    <P Name="machine">14</P>
+    <P Name="name">BINS1/Turning equations</P>
+    <P Name="chart">83</P>
+  </instance>
+  <instance id="97">
+    <P Name="machine">14</P>
+    <P Name="name">BINS1/calc rotation matrix</P>
+    <P Name="chart">91</P>
+  </instance>
+  <instance id="104">
+    <P Name="machine">14</P>
+    <P Name="name">BINS1/normalize angles</P>
+    <P Name="chart">98</P>
   </instance>
 </Stateflow>
 
@@ -1769,13 +3213,17 @@ __MWOPC_PART_BEGIN__ /simulink/systems/_rels/system_root.xml.rels
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
   <Relationship Id="system_103" Target="system_103.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
+  <Relationship Id="system_259" Target="system_259.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
+  <Relationship Id="system_270" Target="system_270.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
+  <Relationship Id="system_279" Target="system_279.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
+  <Relationship Id="system_299" Target="system_299.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
+  <Relationship Id="system_305" Target="system_305.xml" Type="http://schemas.mathworks.com/simulink/2010/relationships/system"/>
 </Relationships>
 
 __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[0, 0, 1174, 1050]</P>
-  <P Name="ZoomFactor">125</P>
+  <P Name="Location">[0, 0, 1259, 1050]</P>
   <Block BlockType="Inport" Name="a" SID="104">
     <P Name="Position">[25, 233, 55, 247]</P>
     <P Name="ZOrder">74</P>
@@ -1809,6 +3257,11 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
     <P Name="ZOrder">81</P>
     <P Name="Value">b_w</P>
   </Block>
+  <Block BlockType="Fcn" Name="Fcn" SID="257">
+    <P Name="Position">[660, 185, 720, 215]</P>
+    <P Name="ZOrder">289</P>
+    <P Name="Expr">-0.839*u(1) - 0.545*u(3)</P>
+  </Block>
   <Block BlockType="Integrator" Name="Integrator" SID="109">
     <PortCounts in="2" out="1"/>
     <P Name="Position">[225, 92, 255, 123]</P>
@@ -1818,14 +3271,14 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   </Block>
   <Block BlockType="Integrator" Name="Integrator1" SID="110">
     <PortCounts in="3" out="1"/>
-    <P Name="Position">[625, 194, 655, 226]</P>
+    <P Name="Position">[635, 259, 665, 291]</P>
     <P Name="ZOrder">61</P>
     <P Name="ExternalReset">rising</P>
     <P Name="InitialConditionSource">external</P>
   </Block>
   <Block BlockType="Integrator" Name="Integrator2" SID="111">
     <PortCounts in="2" out="1"/>
-    <P Name="Position">[705, 202, 735, 233]</P>
+    <P Name="Position">[735, 267, 765, 298]</P>
     <P Name="ZOrder">63</P>
     <P Name="InitialConditionSource">external</P>
   </Block>
@@ -1837,9 +3290,17 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   </Block>
   <Block BlockType="Scope" Name="Scope" SID="239">
     <PortCounts in="1"/>
-    <P Name="Position">[610, 129, 640, 161]</P>
+    <P Name="Position">[635, 129, 665, 161]</P>
     <P Name="ZOrder">79</P>
     <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-4.12864&apos;,&apos;MaxYLimReal&apos;,&apos;3.73858&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;4.12864&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;Sum:1&apos;,&apos;Sum:2&apos;,&apos;Sum:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-4.12864&apos;,&apos;MaxYLimReal&apos;,&apos;3.73858&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;4.12864&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousAutoscale&apos;,&apos;X&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,3),&apos;signalstats&apos;,[]),&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[11 336 1014 420])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope1" SID="258">
+    <PortCounts in="1"/>
+    <P Name="Position">[760, 184, 790, 216]</P>
+    <P Name="ZOrder">290</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-4.55163&apos;,&apos;MaxYLimReal&apos;,&apos;6.40688&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;6.40688&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Fcn&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-4.55163&apos;,&apos;MaxYLimReal&apos;,&apos;6.40688&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;6.40688&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[223 163 963 420])</P>
     <P Name="NumInputPorts">1</P>
     <P Name="Floating">off</P>
   </Block>
@@ -1938,11 +3399,11 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
     <System Ref="system_115"/>
   </Block>
   <Block BlockType="Outport" Name="r_e" SID="116">
-    <P Name="Position">[770, 213, 800, 227]</P>
+    <P Name="Position">[800, 278, 830, 292]</P>
     <P Name="ZOrder">70</P>
   </Block>
   <Block BlockType="Outport" Name="v_e" SID="117">
-    <P Name="Position">[770, 158, 800, 172]</P>
+    <P Name="Position">[800, 248, 830, 262]</P>
     <P Name="ZOrder">71</P>
     <P Name="Port">2</P>
   </Block>
@@ -1971,8 +3432,16 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
     <P Name="Points">[19, 0]</P>
     <Branch>
       <P Name="ZOrder">7</P>
-      <P Name="Points">[0, 41; -122, 0; 0, 39]</P>
-      <P Name="Dst">114#in:1</P>
+      <P Name="Points">[0, 41; -21, 0]</P>
+      <Branch>
+        <P Name="ZOrder">70</P>
+        <P Name="Points">[-101, 0; 0, 39]</P>
+        <P Name="Dst">114#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">69</P>
+        <P Name="Points">[0, 0]</P>
+      </Branch>
     </Branch>
     <Branch>
       <P Name="ZOrder">8</P>
@@ -1991,21 +3460,21 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   <Line>
     <P Name="ZOrder">9</P>
     <P Name="Src">110#out:1</P>
-    <P Name="Points">[10, 0]</P>
+    <P Name="Points">[48, 0]</P>
+    <Branch>
+      <P Name="ZOrder">63</P>
+      <P Name="Points">[0, -20]</P>
+      <P Name="Dst">117#in:1</P>
+    </Branch>
     <Branch>
       <P Name="ZOrder">10</P>
       <P Name="Dst">111#in:1</P>
-    </Branch>
-    <Branch>
-      <P Name="ZOrder">11</P>
-      <P Name="Points">[0, -45]</P>
-      <P Name="Dst">117#in:1</P>
     </Branch>
   </Line>
   <Line>
     <P Name="ZOrder">12</P>
     <P Name="Src">106#out:1</P>
-    <P Name="Points">[630, 0]</P>
+    <P Name="Points">[637, 0; 0, -25]</P>
     <P Name="Dst">111#in:2</P>
   </Line>
   <Line>
@@ -2054,15 +3523,20 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   <Line>
     <P Name="ZOrder">22</P>
     <P Name="Src">127#out:1</P>
-    <P Name="Points">[17, 0]</P>
+    <P Name="Points">[39, 0]</P>
+    <Branch>
+      <P Name="ZOrder">25</P>
+      <P Name="Points">[0, 65]</P>
+      <P Name="Dst">110#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">65</P>
+      <P Name="Dst">257#in:1</P>
+    </Branch>
     <Branch>
       <P Name="ZOrder">26</P>
       <P Name="Points">[0, -55]</P>
       <P Name="Dst">239#in:1</P>
-    </Branch>
-    <Branch>
-      <P Name="ZOrder">25</P>
-      <P Name="Dst">110#in:1</P>
     </Branch>
   </Line>
   <Line>
@@ -2073,7 +3547,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   <Line>
     <P Name="ZOrder">24</P>
     <P Name="Src">107#out:1</P>
-    <P Name="Points">[441, 0; 0, -55]</P>
+    <P Name="Points">[230, 0; 0, 16; 300, 0; 0, -6]</P>
     <P Name="Dst">110#in:3</P>
   </Line>
   <Line>
@@ -2112,8 +3586,13 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_103.xml
   <Line>
     <P Name="ZOrder">42</P>
     <P Name="Src">255#out:1</P>
-    <P Name="Points">[33, 0; 0, -55]</P>
+    <P Name="Points">[30, 0; 0, 10]</P>
     <P Name="Dst">110#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">67</P>
+    <P Name="Src">257#out:1</P>
+    <P Name="Dst">258#in:1</P>
   </Line>
 </System>
 
@@ -2416,14 +3895,669 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_251.xml
   </Line>
 </System>
 
+__MWOPC_PART_BEGIN__ /simulink/systems/system_259.xml
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[223, 338, 826, 833]</P>
+  <P Name="PaperType">usletter</P>
+  <P Name="SIDHighWatermark">29</P>
+  <Block BlockType="Inport" Name="speed" SID="259::1">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">-1</P>
+  </Block>
+  <Block BlockType="Inport" Name="course" SID="259::28">
+    <P Name="Position">[20, 136, 40, 154]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="259::26">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 230, 320, 270]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="259::25">
+    <P Name="Tag">Stateflow S-Function 1</P>
+    <PortCounts in="2" out="3"/>
+    <P Name="Position">[180, 100, 230, 180]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[2 3]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">vEast</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="Name">vNorth</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="259::27">
+    <P Name="Position">[460, 241, 480, 259]</P>
+    <P Name="ZOrder">18</P>
+  </Block>
+  <Block BlockType="Outport" Name="vEast" SID="259::5">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">-5</P>
+  </Block>
+  <Block BlockType="Outport" Name="vNorth" SID="259::29">
+    <P Name="Position">[460, 136, 480, 154]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">14</P>
+    <P Name="Src">259::1#out:1</P>
+    <P Name="Points">[80, 0; 0, 10]</P>
+    <P Name="Dst">259::25#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">15</P>
+    <P Name="Src">259::28#out:1</P>
+    <P Name="Points">[40, 0; 0, 15]</P>
+    <P Name="Dst">259::25#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">vEast</P>
+    <P Name="ZOrder">16</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">259::25#out:2</P>
+    <P Name="Points">[73, 0; 0, -30]</P>
+    <P Name="Dst">259::5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">vNorth</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">259::25#out:3</P>
+    <P Name="Points">[147, 0; 0, -20]</P>
+    <P Name="Dst">259::29#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">18</P>
+    <P Name="Src">259::26#out:1</P>
+    <P Name="Dst">259::27#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">19</P>
+    <P Name="Src">259::25#out:1</P>
+    <P Name="Points">[15, 0; 0, 135]</P>
+    <P Name="Dst">259::26#in:1</P>
+  </Line>
+</System>
+
+__MWOPC_PART_BEGIN__ /simulink/systems/system_270.xml
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[223, 338, 826, 833]</P>
+  <P Name="PaperType">usletter</P>
+  <P Name="SIDHighWatermark">29</P>
+  <Block BlockType="Inport" Name="u" SID="270::1">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">-1</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="270::26">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 245, 320, 285]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="270::25">
+    <P Name="Tag">Stateflow S-Function 3</P>
+    <PortCounts in="1" out="4"/>
+    <P Name="Position">[180, 102, 230, 203]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[1 4]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">Eclean</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="Name">Nclean</P>
+      </Port>
+      <Port Type="out" Index="4">
+        <P Name="Name">jump</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="270::27">
+    <P Name="Position">[460, 256, 480, 274]</P>
+    <P Name="ZOrder">18</P>
+  </Block>
+  <Block BlockType="Outport" Name="Eclean" SID="270::5">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">-5</P>
+  </Block>
+  <Block BlockType="Outport" Name="Nclean" SID="270::28">
+    <P Name="Position">[460, 136, 480, 154]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Outport" Name="jump" SID="270::29">
+    <P Name="Position">[460, 171, 480, 189]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Port">3</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">14</P>
+    <P Name="Src">270::1#out:1</P>
+    <P Name="Points">[65, 0; 0, 45]</P>
+    <P Name="Dst">270::25#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Eclean</P>
+    <P Name="ZOrder">15</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">270::25#out:2</P>
+    <P Name="Points">[55, 0; 0, -30]</P>
+    <P Name="Dst">270::5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Nclean</P>
+    <P Name="ZOrder">16</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">270::25#out:3</P>
+    <P Name="Points">[109, 0; 0, -20]</P>
+    <P Name="Dst">270::28#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">jump</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">270::25#out:4</P>
+    <P Name="Points">[164, 0; 0, -10]</P>
+    <P Name="Dst">270::29#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">18</P>
+    <P Name="Src">270::26#out:1</P>
+    <P Name="Dst">270::27#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">19</P>
+    <P Name="Src">270::25#out:1</P>
+    <P Name="Points">[15, 0; 0, 150]</P>
+    <P Name="Dst">270::26#in:1</P>
+  </Line>
+</System>
+
+__MWOPC_PART_BEGIN__ /simulink/systems/system_279.xml
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[223, 338, 826, 833]</P>
+  <P Name="PaperType">usletter</P>
+  <P Name="SIDHighWatermark">35</P>
+  <Block BlockType="Inport" Name="speed" SID="279::1">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">-1</P>
+  </Block>
+  <Block BlockType="Inport" Name="course" SID="279::28">
+    <P Name="Position">[20, 136, 40, 154]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Inport" Name="run" SID="279::29">
+    <P Name="Position">[20, 171, 40, 189]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Port">3</P>
+  </Block>
+  <Block BlockType="Inport" Name="roads" SID="279::30">
+    <P Name="Position">[20, 206, 40, 224]</P>
+    <P Name="ZOrder">21</P>
+    <P Name="Port">4</P>
+  </Block>
+  <Block BlockType="Inport" Name="start" SID="279::31">
+    <P Name="Position">[20, 246, 40, 264]</P>
+    <P Name="ZOrder">22</P>
+    <P Name="Port">5</P>
+  </Block>
+  <Block BlockType="Inport" Name="fixState" SID="279::35">
+    <P Name="Position">[20, 281, 40, 299]</P>
+    <P Name="ZOrder">26</P>
+    <P Name="Port">6</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="279::26">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 280, 320, 320]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="279::25">
+    <P Name="Tag">Stateflow S-Function 4</P>
+    <PortCounts in="6" out="5"/>
+    <P Name="Position">[180, 107, 230, 248]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[6 5]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">east</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="Name">north</P>
+      </Port>
+      <Port Type="out" Index="4">
+        <P Name="Name">arcID</P>
+      </Port>
+      <Port Type="out" Index="5">
+        <P Name="Name">lastNode</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="279::27">
+    <P Name="Position">[460, 291, 480, 309]</P>
+    <P Name="ZOrder">18</P>
+  </Block>
+  <Block BlockType="Outport" Name="east" SID="279::5">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">-5</P>
+  </Block>
+  <Block BlockType="Outport" Name="north" SID="279::32">
+    <P Name="Position">[460, 136, 480, 154]</P>
+    <P Name="ZOrder">23</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Outport" Name="arcID" SID="279::33">
+    <P Name="Position">[460, 171, 480, 189]</P>
+    <P Name="ZOrder">24</P>
+    <P Name="Port">3</P>
+  </Block>
+  <Block BlockType="Outport" Name="lastNode" SID="279::34">
+    <P Name="Position">[460, 206, 480, 224]</P>
+    <P Name="ZOrder">25</P>
+    <P Name="Port">4</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">65</P>
+    <P Name="Src">279::1#out:1</P>
+    <P Name="Dst">279::25#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">66</P>
+    <P Name="Src">279::28#out:1</P>
+    <P Name="Points">[20, 0; 0, -5]</P>
+    <P Name="Dst">279::25#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">67</P>
+    <P Name="Src">279::29#out:1</P>
+    <P Name="Points">[39, 0; 0, -15]</P>
+    <P Name="Dst">279::25#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">68</P>
+    <P Name="Src">279::30#out:1</P>
+    <P Name="Points">[59, 0; 0, -25]</P>
+    <P Name="Dst">279::25#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">69</P>
+    <P Name="Src">279::31#out:1</P>
+    <P Name="Points">[81, 0; 0, -40]</P>
+    <P Name="Dst">279::25#in:5</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">70</P>
+    <P Name="Src">279::35#out:1</P>
+    <P Name="Points">[100, 0; 0, -50]</P>
+    <P Name="Dst">279::25#in:6</P>
+  </Line>
+  <Line>
+    <P Name="Name">east</P>
+    <P Name="ZOrder">71</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">279::25#out:2</P>
+    <P Name="Points">[43, 0; 0, -40]</P>
+    <P Name="Dst">279::5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">north</P>
+    <P Name="ZOrder">72</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">279::25#out:3</P>
+    <P Name="Points">[86, 0; 0, -35]</P>
+    <P Name="Dst">279::32#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">arcID</P>
+    <P Name="ZOrder">73</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">279::25#out:4</P>
+    <P Name="Points">[129, 0; 0, -30]</P>
+    <P Name="Dst">279::33#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">lastNode</P>
+    <P Name="ZOrder">74</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">279::25#out:5</P>
+    <P Name="Points">[172, 0; 0, -25]</P>
+    <P Name="Dst">279::34#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">75</P>
+    <P Name="Src">279::26#out:1</P>
+    <P Name="Dst">279::27#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">76</P>
+    <P Name="Src">279::25#out:1</P>
+    <P Name="Points">[15, 0; 0, 180]</P>
+    <P Name="Dst">279::26#in:1</P>
+  </Line>
+</System>
+
+__MWOPC_PART_BEGIN__ /simulink/systems/system_299.xml
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[223, 338, 826, 833]</P>
+  <P Name="PaperType">usletter</P>
+  <P Name="SIDHighWatermark">33</P>
+  <Block BlockType="Inport" Name="match" SID="299::1">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">-1</P>
+  </Block>
+  <Block BlockType="Inport" Name="arcID" SID="299::28">
+    <P Name="Position">[20, 136, 40, 154]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="Port">2</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">arcID</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="east" SID="299::29">
+    <P Name="Position">[20, 171, 40, 189]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Port">3</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">east</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="north" SID="299::30">
+    <P Name="Position">[20, 206, 40, 224]</P>
+    <P Name="ZOrder">21</P>
+    <P Name="Port">4</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">north</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="roads" SID="299::31">
+    <P Name="Position">[20, 246, 40, 264]</P>
+    <P Name="ZOrder">22</P>
+    <P Name="Port">5</P>
+  </Block>
+  <Block BlockType="Inport" Name="fixes" SID="299::32">
+    <P Name="Position">[20, 281, 40, 299]</P>
+    <P Name="ZOrder">23</P>
+    <P Name="Port">6</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="299::26">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 230, 320, 270]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="299::25">
+    <P Name="Tag">Stateflow S-Function 5</P>
+    <PortCounts in="6" out="3"/>
+    <P Name="Position">[180, 107, 230, 248]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[6 3]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">fixCmd</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="Name">ahead_m</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="299::27">
+    <P Name="Position">[460, 241, 480, 259]</P>
+    <P Name="ZOrder">18</P>
+  </Block>
+  <Block BlockType="Outport" Name="fixCmd" SID="299::5">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">-5</P>
+  </Block>
+  <Block BlockType="Outport" Name="ahead_m" SID="299::33">
+    <P Name="Position">[460, 136, 480, 154]</P>
+    <P Name="ZOrder">24</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">44</P>
+    <P Name="Src">299::1#out:1</P>
+    <P Name="Dst">299::25#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">45</P>
+    <P Name="Src">299::28#out:1</P>
+    <P Name="Dst">299::25#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">46</P>
+    <P Name="Src">299::29#out:1</P>
+    <P Name="Dst">299::25#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">47</P>
+    <P Name="Src">299::30#out:1</P>
+    <P Name="Dst">299::25#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">48</P>
+    <P Name="Src">299::31#out:1</P>
+    <P Name="Dst">299::25#in:5</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">49</P>
+    <P Name="Src">299::32#out:1</P>
+    <P Name="Dst">299::25#in:6</P>
+  </Line>
+  <Line>
+    <P Name="Name">fixCmd</P>
+    <P Name="ZOrder">50</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">299::25#out:2</P>
+    <P Name="Dst">299::5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">ahead_m</P>
+    <P Name="ZOrder">51</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">299::25#out:3</P>
+    <P Name="Points">[106, 0; 0, -80]</P>
+    <P Name="Dst">299::33#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">52</P>
+    <P Name="Src">299::26#out:1</P>
+    <P Name="Dst">299::27#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">53</P>
+    <P Name="Src">299::25#out:1</P>
+    <P Name="Dst">299::26#in:1</P>
+  </Line>
+</System>
+
+__MWOPC_PART_BEGIN__ /simulink/systems/system_305.xml
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[223, 338, 826, 833]</P>
+  <P Name="PaperType">usletter</P>
+  <P Name="SIDHighWatermark">33</P>
+  <Block BlockType="Inport" Name="match" SID="305::1">
+    <P Name="Position">[20, 101, 40, 119]</P>
+    <P Name="ZOrder">-1</P>
+  </Block>
+  <Block BlockType="Inport" Name="arcID" SID="305::28">
+    <P Name="Position">[20, 136, 40, 154]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="Port">2</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">arcID</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="east" SID="305::29">
+    <P Name="Position">[20, 171, 40, 189]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Port">3</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">east</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="north" SID="305::30">
+    <P Name="Position">[20, 206, 40, 224]</P>
+    <P Name="ZOrder">21</P>
+    <P Name="Port">4</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">north</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="run" SID="305::31">
+    <P Name="Position">[20, 246, 40, 264]</P>
+    <P Name="ZOrder">22</P>
+    <P Name="Port">5</P>
+  </Block>
+  <Block BlockType="Inport" Name="roads" SID="305::32">
+    <P Name="Position">[20, 281, 40, 299]</P>
+    <P Name="ZOrder">23</P>
+    <P Name="Port">6</P>
+  </Block>
+  <Block BlockType="Inport" Name="fixes" SID="305::33">
+    <P Name="Position">[20, 316, 40, 334]</P>
+    <P Name="ZOrder">24</P>
+    <P Name="Port">7</P>
+  </Block>
+  <Block BlockType="Demux" Name=" Demux " SID="305::26">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[270, 230, 320, 270]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="Outputs">1</P>
+  </Block>
+  <Block BlockType="S-Function" Name=" SFunction " SID="305::25">
+    <P Name="Tag">Stateflow S-Function 6</P>
+    <PortCounts in="7" out="2"/>
+    <P Name="Position">[180, 110, 230, 270]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="FunctionName">sf_sfun</P>
+    <P Name="PortCounts">[7 2]</P>
+    <P Name="SFunctionDeploymentMode">off</P>
+    <P Name="EnableBusSupport">on</P>
+    <P Name="SFcnIsStateOwnerBlock">off</P>
+    <PortProperties>
+      <Port Type="out" Index="2">
+        <P Name="Name">fixCmd</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Terminator" Name=" Terminator " SID="305::27">
+    <P Name="Position">[460, 241, 480, 259]</P>
+    <P Name="ZOrder">18</P>
+  </Block>
+  <Block BlockType="Outport" Name="fixCmd" SID="305::5">
+    <P Name="Position">[460, 101, 480, 119]</P>
+    <P Name="ZOrder">-5</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">44</P>
+    <P Name="Src">305::1#out:1</P>
+    <P Name="Points">[66, 0; 0, 20]</P>
+    <P Name="Dst">305::25#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">45</P>
+    <P Name="Src">305::28#out:1</P>
+    <P Name="Points">[65, 0; 0, 5]</P>
+    <P Name="Dst">305::25#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">46</P>
+    <P Name="Src">305::29#out:1</P>
+    <P Name="Points">[60, 0; 0, -10]</P>
+    <P Name="Dst">305::25#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">47</P>
+    <P Name="Src">305::30#out:1</P>
+    <P Name="Points">[65, 0; 0, -25]</P>
+    <P Name="Dst">305::25#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">48</P>
+    <P Name="Src">305::31#out:1</P>
+    <P Name="Points">[30, 0; 0, -45]</P>
+    <P Name="Dst">305::25#in:5</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">49</P>
+    <P Name="Src">305::32#out:1</P>
+    <P Name="Points">[83, 0; 0, -60]</P>
+    <P Name="Dst">305::25#in:6</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">50</P>
+    <P Name="Src">305::33#out:1</P>
+    <P Name="Points">[109, 0; 0, -75]</P>
+    <P Name="Dst">305::25#in:7</P>
+  </Line>
+  <Line>
+    <P Name="Name">fixCmd</P>
+    <P Name="ZOrder">51</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">305::25#out:2</P>
+    <P Name="Points">[5, 0; 0, -120]</P>
+    <P Name="Dst">305::5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">52</P>
+    <P Name="Src">305::26#out:1</P>
+    <P Name="Dst">305::27#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">53</P>
+    <P Name="Src">305::25#out:1</P>
+    <P Name="Points">[15, 0; 0, 100]</P>
+    <P Name="Dst">305::26#in:1</P>
+  </Line>
+</System>
+
 __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
 <?xml version="1.0" encoding="utf-8"?>
 <System>
-  <P Name="Location">[0, 0, 1174, 1050]</P>
+  <P Name="Location">[0, 358, 960, 1050]</P>
   <P Name="Open">on</P>
-  <P Name="ZoomFactor">125</P>
+  <P Name="ZoomFactor">60</P>
   <P Name="ReportName">simulink-default.rpt</P>
-  <P Name="SIDHighWatermark">256</P>
+  <P Name="SIDHighWatermark">307</P>
   <Block BlockType="SubSystem" Name="BINS1" SID="103">
     <PortCounts in="5" out="3"/>
     <P Name="Position">[530, 493, 635, 627]</P>
@@ -2435,8 +4569,20 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     </PortProperties>
     <System Ref="system_103"/>
   </Block>
+  <Block BlockType="Bias" Name="Bias" SID="274">
+    <P Name="Position">[1225, 810, 1265, 840]</P>
+    <P Name="ZOrder">309</P>
+    <P Name="Bias">eastStart</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Bias" Name="Bias1" SID="275">
+    <P Name="Position">[1210, 900, 1250, 930]</P>
+    <P Name="ZOrder">310</P>
+    <P Name="Bias">northStart</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
   <Block BlockType="Constant" Name="Constant" SID="236">
-    <P Name="Position">[305, 570, 335, 600]</P>
+    <P Name="Position">[310, 570, 340, 600]</P>
     <P Name="ZOrder">85</P>
     <P Name="Value">r0</P>
   </Block>
@@ -2446,9 +4592,24 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     <P Name="Value">v0</P>
   </Block>
   <Block BlockType="Constant" Name="Constant2" SID="238">
-    <P Name="Position">[225, 650, 395, 680]</P>
+    <P Name="Position">[310, 650, 480, 680]</P>
     <P Name="ZOrder">87</P>
     <P Name="Value">[theta0 psi0 gamma0]</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant3" SID="280">
+    <P Name="Position">[780, 1020, 810, 1050]</P>
+    <P Name="ZOrder">315</P>
+    <P Name="Value">roadData</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant4" SID="281">
+    <P Name="Position">[780, 1065, 810, 1095]</P>
+    <P Name="ZOrder">316</P>
+    <P Name="Value">roadStart</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant5" SID="300">
+    <P Name="Position">[700, 1330, 730, 1360]</P>
+    <P Name="ZOrder">334</P>
+    <P Name="Value">fixes</P>
   </Block>
   <Block BlockType="Demux" Name="Demux" SID="245">
     <PortCounts in="1" out="3"/>
@@ -2456,49 +4617,269 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     <P Name="ZOrder">91</P>
     <P Name="Outputs">3</P>
   </Block>
+  <Block BlockType="Demux" Name="Demux1" SID="260">
+    <PortCounts in="1" out="3"/>
+    <P Name="Position">[720, 786, 725, 824]</P>
+    <P Name="ZOrder">295</P>
+    <P Name="Outputs">3</P>
+  </Block>
+  <Block BlockType="Display" Name="Display" SID="301">
+    <PortCounts in="1"/>
+    <P Name="Position">[1160, 1310, 1250, 1340]</P>
+    <P Name="ZOrder">335</P>
+    <P Name="Decimation">1</P>
+  </Block>
   <Block BlockType="Fcn" Name="Fcn" SID="247">
     <P Name="Position">[785, 605, 845, 635]</P>
     <P Name="ZOrder">289</P>
     <P Name="Expr">sqrt(u(1)^2 + u(3)^2)</P>
   </Block>
   <Block BlockType="FromWorkspace" Name="From&#xA;Workspace" SID="234">
-    <P Name="Position">[270, 498, 335, 522]</P>
+    <P Name="Position">[310, 503, 375, 527]</P>
     <P Name="ZOrder">83</P>
     <P Name="VariableName">acc_in</P>
   </Block>
   <Block BlockType="FromWorkspace" Name="From&#xA;Workspace1" SID="235">
-    <P Name="Position">[270, 538, 335, 562]</P>
+    <P Name="Position">[310, 538, 375, 562]</P>
     <P Name="ZOrder">84</P>
     <P Name="VariableName">gyro_in</P>
   </Block>
   <Block BlockType="FromWorkspace" Name="From&#xA;Workspace2" SID="248">
     <P Name="Position">[780, 643, 845, 667]</P>
     <P Name="ZOrder">290</P>
+    <P Name="VariableName">gps_filter_in</P>
+    <P Name="Interpolate">off</P>
+    <P Name="OutputAfterFinalValue">Holding final value</P>
+  </Block>
+  <Block BlockType="FromWorkspace" Name="From&#xA;Workspace3" SID="271">
+    <P Name="Position">[745, 708, 810, 732]</P>
+    <P Name="ZOrder">306</P>
     <P Name="VariableName">gps_speed</P>
+  </Block>
+  <Block BlockType="FromWorkspace" Name="From&#xA;Workspace4" SID="294">
+    <P Name="Position">[485, 1118, 550, 1142]</P>
+    <P Name="ZOrder">328</P>
+    <P Name="VariableName">roadFixTest</P>
+    <P Name="SampleTime">0.1</P>
+    <P Name="Interpolate">off</P>
+    <P Name="OutputAfterFinalValue">Holding final value</P>
+  </Block>
+  <Block BlockType="FromWorkspace" Name="From&#xA;Workspace5" SID="295">
+    <P Name="Position">[800, 1158, 865, 1182]</P>
+    <P Name="ZOrder">329</P>
+    <P Name="VariableName">gpsFixIndex</P>
+    <P Name="SampleTime">0.01</P>
+    <P Name="Interpolate">off</P>
+    <P Name="OutputAfterFinalValue">Holding final value</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain" SID="267">
+    <P Name="Position">[765, 815, 795, 845]</P>
+    <P Name="ZOrder">302</P>
+    <P Name="Gain">-1</P>
+  </Block>
+  <Block BlockType="Integrator" Name="Integrator" SID="261">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[1110, 827, 1140, 858]</P>
+    <P Name="ZOrder">296</P>
+    <P Name="ExternalReset">rising</P>
+  </Block>
+  <Block BlockType="Integrator" Name="Integrator1" SID="262">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[1110, 892, 1140, 923]</P>
+    <P Name="ZOrder">297</P>
+    <P Name="ExternalReset">rising</P>
+  </Block>
+  <Block BlockType="M-S-Function" Name="Level-2 MATLAB&#xA;S-Function" SID="296">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[910, 1154, 965, 1186]</P>
+    <P Name="ZOrder">330</P>
+    <P Name="FunctionName">gps_road_block</P>
+    <P Name="Parameters">net, fixes</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="MATLAB Function" SID="259">
+    <PortCounts in="2" out="2"/>
+    <P Name="Position">[850, 791, 985, 869]</P>
+    <P Name="ZOrder">294</P>
+    <P Name="ErrorFcn">Stateflow.Translate.translate</P>
+    <P Name="PermitHierarchicalResolution">ExplicitOnly</P>
+    <P Name="TreatAsAtomicUnit">on</P>
+    <P Name="SFBlockType">MATLAB Function</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">vEast</P>
+      </Port>
+      <Port Type="out" Index="2">
+        <P Name="PropagatedSignals">vNorth</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_259"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="MATLAB Function1" SID="270">
+    <PortCounts in="1" out="3"/>
+    <P Name="Position">[910, 646, 985, 744]</P>
+    <P Name="ZOrder">305</P>
+    <P Name="ErrorFcn">Stateflow.Translate.translate</P>
+    <P Name="PermitHierarchicalResolution">ExplicitOnly</P>
+    <P Name="TreatAsAtomicUnit">on</P>
+    <P Name="SFBlockType">MATLAB Function</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Eclean</P>
+      </Port>
+      <Port Type="out" Index="2">
+        <P Name="PropagatedSignals">Nclean</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="PropagatedSignals">jump</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_270"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="MATLAB Function2" SID="299">
+    <PortCounts in="6" out="2"/>
+    <P Name="Position">[870, 1205, 1060, 1335]</P>
+    <P Name="ZOrder">333</P>
+    <P Name="ErrorFcn">Stateflow.Translate.translate</P>
+    <P Name="PermitHierarchicalResolution">ExplicitOnly</P>
+    <P Name="TreatAsAtomicUnit">on</P>
+    <P Name="SFBlockType">MATLAB Function</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">fixCmd</P>
+      </Port>
+      <Port Type="out" Index="2">
+        <P Name="PropagatedSignals">ahead_m</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_299"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="MATLAB Function3" SID="305">
+    <PortCounts in="7" out="1"/>
+    <P Name="Position">[855, 1417, 1030, 1583]</P>
+    <P Name="ZOrder">339</P>
+    <P Name="ErrorFcn">Stateflow.Translate.translate</P>
+    <P Name="PermitHierarchicalResolution">ExplicitOnly</P>
+    <P Name="TreatAsAtomicUnit">on</P>
+    <P Name="SFBlockType">MATLAB Function</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">fixCmd</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_305"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="RoadTracker" SID="279">
+    <PortCounts in="6" out="4"/>
+    <P Name="Position">[885, 941, 985, 1049]</P>
+    <P Name="ZOrder">314</P>
+    <P Name="ErrorFcn">Stateflow.Translate.translate</P>
+    <P Name="PermitHierarchicalResolution">ExplicitOnly</P>
+    <P Name="TreatAsAtomicUnit">on</P>
+    <P Name="SFBlockType">MATLAB Function</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">east</P>
+      </Port>
+      <Port Type="out" Index="2">
+        <P Name="PropagatedSignals">north</P>
+      </Port>
+      <Port Type="out" Index="3">
+        <P Name="PropagatedSignals">arcID</P>
+      </Port>
+      <Port Type="out" Index="4">
+        <P Name="PropagatedSignals">lastNode</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_279"/>
   </Block>
   <Block BlockType="Scope" Name="Scope" SID="240">
     <PortCounts in="1"/>
     <P Name="Position">[650, 384, 680, 416]</P>
     <P Name="ZOrder">88</P>
-    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-84.11945&apos;,&apos;MaxYLimReal&apos;,&apos;17.88456&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;84.11945&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;BINS1/2:1&apos;,&apos;BINS1/2:2&apos;,&apos;BINS1/2:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-84.11945&apos;,&apos;MaxYLimReal&apos;,&apos;17.88456&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;84.11945&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[552 346 560 420],&apos;VisibleAtModelOpen&apos;,&apos;on&apos;)</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-51.7987&apos;,&apos;MaxYLimReal&apos;,&apos;13.19306&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;51.7987&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;BINS1/2:1&apos;,&apos;BINS1/2:2&apos;,&apos;BINS1/2:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-51.7987&apos;,&apos;MaxYLimReal&apos;,&apos;13.19306&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;51.7987&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[552 346 560 420])</P>
     <P Name="NumInputPorts">1</P>
     <P Name="Floating">off</P>
   </Block>
   <Block BlockType="Scope" Name="Scope1" SID="244">
     <PortCounts in="1"/>
-    <P Name="Position">[710, 639, 740, 671]</P>
+    <P Name="Position">[860, 889, 890, 921]</P>
     <P Name="ZOrder">90</P>
-    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData5&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-3.92561&apos;,&apos;MaxYLimReal&apos;,&apos;3.91943&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;3.92561&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;BINS1/y:1&apos;,&apos;BINS1/y:2&apos;,&apos;BINS1/y:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-3.92561&apos;,&apos;MaxYLimReal&apos;,&apos;3.91943&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;3.92561&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,3),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[277 461.880000000002],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[3 3],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[226 136 905 626])</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData5&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-3.92173&apos;,&apos;MaxYLimReal&apos;,&apos;3.92635&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;3.92635&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Gain&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-3.92173&apos;,&apos;MaxYLimReal&apos;,&apos;3.92635&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;3.92635&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousZoomMode&apos;,&apos;ZoomY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[132.05 461.880000000002],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[163 161 905 626])</P>
     <P Name="NumInputPorts">1</P>
     <P Name="Floating">off</P>
   </Block>
   <Block BlockType="Scope" Name="Scope2" SID="249">
     <PortCounts in="2"/>
-    <P Name="Position">[925, 616, 965, 669]</P>
+    <P Name="Position">[925, 581, 965, 634]</P>
     <P Name="ZOrder">291</P>
-    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData6&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-9.30709&apos;,&apos;MaxYLimReal&apos;,&apos;83.76383&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;83.76383&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,2,&apos;LineNames&apos;,{{&apos;Fcn&apos;,&apos;From Workspace2&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-9.30709&apos;,&apos;MaxYLimReal&apos;,&apos;83.76383&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;83.76383&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[312 317 699 462],&apos;VisibleAtModelOpen&apos;,&apos;on&apos;)</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData6&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-2.10526&apos;,&apos;MaxYLimReal&apos;,&apos;19.71439&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;19.71439&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,4,&apos;LineNames&apos;,{{&apos;Fcn&apos;,&apos;From Workspace2:1&apos;,&apos;From Workspace2:2&apos;,&apos;From Workspace2:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-2.10526&apos;,&apos;MaxYLimReal&apos;,&apos;19.71439&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;19.71439&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,2),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[288 305],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[2 2],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)))),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[119 248 922 462])</P>
     <P Name="NumInputPorts">2</P>
     <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope3" SID="266">
+    <PortCounts in="2"/>
+    <P Name="Position">[1100, 746, 1130, 779]</P>
+    <P Name="ZOrder">301</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-19.57368&apos;,&apos;MaxYLimReal&apos;,&apos;12.78574&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;19.57368&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,2,&apos;LineNames&apos;,{{&apos;MATLAB Function/vEast&apos;,&apos;MATLAB Function/vNorth&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-19.57368&apos;,&apos;MaxYLimReal&apos;,&apos;12.78574&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;19.57368&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[347 370 560 420])</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope4" SID="269">
+    <PortCounts in="2"/>
+    <P Name="Position">[1180, 776, 1210, 809]</P>
+    <P Name="ZOrder">304</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData3&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-2658.52956&apos;,&apos;MaxYLimReal&apos;,&apos;300.35388&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;  0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;2658.52956&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,2,&apos;LineNames&apos;,{{&apos;Integrator&apos;,&apos;Integrator1&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-2658.52956&apos;,&apos;MaxYLimReal&apos;,&apos;300.35388&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;  0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;2658.52956&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,2),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[309.2 300.2],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[2 2],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)))),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[145 217 831 582])</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope5" SID="273">
+    <PortCounts in="1"/>
+    <P Name="Position">[1015, 699, 1045, 731]</P>
+    <P Name="ZOrder">308</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData4&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;MATLAB Function1/jump&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope6" SID="285">
+    <PortCounts in="1"/>
+    <P Name="Position">[975, 1074, 1005, 1106]</P>
+    <P Name="ZOrder">320</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData5&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-144.9401&apos;,&apos;MaxYLimReal&apos;,&apos;2571.75&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;2571.75&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 0.909803921568627 0.392156862745098;0.149019607843137 0.549019607843137 0.866666666666667;0.96078431372549 0.466666666666667 0.16078431372549;0.286274509803922 0.858823529411765 0.250980392156863;0.752941176470588 0.36078431372549 0.984313725490196;0.423529411764706 0.956862745098039 1;0.949019607843137 0.403921568627451 0.772549019607843],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;RoadTracker/lastNode&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-144.9401&apos;,&apos;MaxYLimReal&apos;,&apos;2571.75&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;2571.75&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousZoomMode&apos;,&apos;ZoomOut&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[404.2 404],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2024a&apos;)),&apos;Version&apos;,&apos;2024a&apos;,&apos;Position&apos;,[113 371 841 420])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Step" Name="Step" SID="264">
+    <P Name="Position">[1035, 855, 1065, 885]</P>
+    <P Name="ZOrder">299</P>
+    <P Name="Time">280</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Step" Name="Step1" SID="265">
+    <P Name="Position">[1040, 765, 1070, 795]</P>
+    <P Name="ZOrder">300</P>
+    <P Name="Time">280</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Step" Name="Step2" SID="282">
+    <P Name="Position">[745, 980, 775, 1010]</P>
+    <P Name="ZOrder">317</P>
+    <P Name="Time">280</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Sum" Name="Sum" SID="304">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[670, 1120, 690, 1140]</P>
+    <P Name="ZOrder">338</P>
+    <P Name="Inputs">|++</P>
+  </Block>
+  <Block BlockType="Terminator" Name="Terminator" SID="286">
+    <P Name="Position">[1125, 1070, 1145, 1090]</P>
+    <P Name="ZOrder">321</P>
   </Block>
   <Block BlockType="ToWorkspace" Name="To Workspace" SID="250">
     <PortCounts in="1"/>
@@ -2512,13 +4893,115 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
   </Block>
   <Block BlockType="ToWorkspace" Name="To Workspace1" SID="256">
     <PortCounts in="1"/>
-    <P Name="Position">[695, 740, 785, 770]</P>
+    <P Name="Position">[635, 840, 725, 870]</P>
     <P Name="ZOrder">293</P>
     <P Name="VariableName">ang_try</P>
     <P Name="MaxDataPoints">inf</P>
     <P Name="SaveFormat">Timeseries</P>
     <P Name="FixptAsFi">on</P>
     <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace10" SID="306">
+    <PortCounts in="1"/>
+    <P Name="Position">[1110, 1485, 1200, 1515]</P>
+    <P Name="ZOrder">340</P>
+    <P Name="VariableName">roadJumpLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace2" SID="276">
+    <PortCounts in="1"/>
+    <P Name="Position">[1285, 765, 1375, 795]</P>
+    <P Name="ZOrder">311</P>
+    <P Name="VariableName">eastCalc</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace3" SID="277">
+    <PortCounts in="1"/>
+    <P Name="Position">[1305, 965, 1395, 995]</P>
+    <P Name="ZOrder">312</P>
+    <P Name="VariableName">northCalc</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace4" SID="287">
+    <PortCounts in="1"/>
+    <P Name="Position">[915, 1117, 985, 1143]</P>
+    <P Name="ZOrder">322</P>
+    <P Name="VariableName">roadNodeLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace5" SID="288">
+    <PortCounts in="1"/>
+    <P Name="Position">[1075, 1107, 1145, 1133]</P>
+    <P Name="ZOrder">323</P>
+    <P Name="VariableName">roadArcLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace6" SID="291">
+    <PortCounts in="1"/>
+    <P Name="Position">[1040, 927, 1110, 953]</P>
+    <P Name="ZOrder">325</P>
+    <P Name="VariableName">roadEastLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace7" SID="292">
+    <PortCounts in="1"/>
+    <P Name="Position">[1075, 1002, 1145, 1028]</P>
+    <P Name="ZOrder">326</P>
+    <P Name="VariableName">roadNorthLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace8" SID="297">
+    <PortCounts in="1"/>
+    <P Name="Position">[1000, 1155, 1090, 1185]</P>
+    <P Name="ZOrder">331</P>
+    <P Name="VariableName">gpsMatchLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ToWorkspace" Name="To Workspace9" SID="302">
+    <PortCounts in="1"/>
+    <P Name="Position">[1100, 1245, 1190, 1275]</P>
+    <P Name="ZOrder">336</P>
+    <P Name="VariableName">roadCandidateLog</P>
+    <P Name="MaxDataPoints">inf</P>
+    <P Name="SaveFormat">Timeseries</P>
+    <P Name="FixptAsFi">on</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="UnitDelay" Name="Unit Delay" SID="303">
+    <P Name="Position">[610, 1153, 645, 1187]</P>
+    <P Name="ZOrder">337</P>
+    <P Name="SampleTime">0.1</P>
+    <P Name="HasFrameUpgradeWarning">on</P>
+  </Block>
+  <Block BlockType="UnitDelay" Name="Unit Delay1" SID="307">
+    <P Name="Position">[1095, 1418, 1130, 1452]</P>
+    <P Name="ZOrder">341</P>
+    <P Name="SampleTime">0.1</P>
+    <P Name="HasFrameUpgradeWarning">on</P>
   </Block>
   <Block BlockType="Record" Name="XY Graph" SID="246">
     <PortCounts in="2"/>
@@ -2542,7 +5025,7 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
         <P Name="PlotBorder" Class="char">Show</P>
         <P Name="UpdateMode" Class="char">Wrap</P>
         <P Name="TimeSpan" Class="char">Auto</P>
-        <P Name="TLimits" Class="double">[0.0, 310.0]</P>
+        <P Name="TLimits" Class="double">[0.0, 301.0]</P>
         <P Name="YLimits" Class="double">[-3.0, 3.0]</P>
         <P Name="ScaleAtStop" Class="logical">1</P>
       </Object>
@@ -2576,18 +5059,186 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
     <P Name="VisualizationBindings">{&quot;xyplotplugin&quot;:{&quot;info&quot;:[{&quot;series&quot;:[{&quot;bindingParametersList&quot;:[{&quot;parameter&quot;:&quot;X-Axis&quot;,&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;Demux:3&quot;},{&quot;parameter&quot;:&quot;Y-Axis&quot;,&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;Demux:1&quot;}],&quot;seriesID&quot;:0}],&quot;subplotID&quot;:1}]}}</P>
     <P Name="CompatibilityTag">XY</P>
   </Block>
+  <Block BlockType="Record" Name="XY Graph1" SID="263">
+    <PortCounts in="2"/>
+    <P Name="Position">[1315, 829, 1395, 896]</P>
+    <P Name="ZOrder">298</P>
+    <P Name="NumPorts" Ref="bdmxdata:NumPorts_263"/>
+    <P Name="FileSettingsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;excelSettings&quot;:{&quot;content&quot;:{},&quot;type&quot;:&quot;Streamout.ExcelSettings&quot;}},&quot;type&quot;:&quot;Streamout.FileSettingStorage&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <P Name="FrameSettings" Ref="bdmxdata:FrameSettings_263"/>
+    <P Name="Layout">[1 1]</P>
+    <P Name="SignalsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;signals&quot;:[{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#a2142f&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:1,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;Bias&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;},{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#139fff&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:2,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;Bias1&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;}]},&quot;type&quot;:&quot;RecordBlkView.InputSignals&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <Object PropName="PlotPreferences" ObjectID="6" ClassName="Simulink.record.internal.PlotPreferences">
+      <Object PropName="Time" ObjectID="7" ClassName="Simulink.record.internal.TimePlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="TicksPosition" Class="char">Outside</P>
+        <P Name="TickLabels" Class="char">All</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="LegendPosition" Class="char">TopLeft</P>
+        <P Name="Markers" Class="char">Hide</P>
+        <P Name="GridLines" Class="char">All</P>
+        <P Name="PlotBorder" Class="char">Show</P>
+        <P Name="UpdateMode" Class="char">Wrap</P>
+        <P Name="TimeSpan" Class="char">Auto</P>
+        <P Name="TLimits" Class="double">[0.0, 301.0]</P>
+        <P Name="YLimits" Class="double">[-3.0, 3.0]</P>
+        <P Name="ScaleAtStop" Class="logical">1</P>
+      </Object>
+      <Object PropName="XY" ObjectID="8" ClassName="Simulink.record.internal.XYPlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="Line" Class="char">Hide</P>
+        <P Name="LineColor" Class="char">YColor</P>
+        <P Name="Markers" Class="char">Show</P>
+        <P Name="MarkerBorder" Class="char">XColor</P>
+        <P Name="MarkerFill" Class="char">YColor</P>
+        <P Name="MarkerSize" Class="double">3.0</P>
+        <P Name="TrendLine" Class="char">Hide</P>
+        <P Name="TrendLineColor" Class="double">[1.0, 0.0, 0.0]</P>
+        <P Name="TrendLineWeight" Class="double">2.5</P>
+        <P Name="TrendLineType" Class="char">Linear</P>
+        <P Name="PolynomialOrder" Class="double">3.0</P>
+        <P Name="GridLines" Class="char">On</P>
+        <Object PropName="LocalXYSettings" ObjectID="9" ClassName="Simulink.record.internal.LocalXYSettings">
+          <P Name="SubPlotID" Class="int32">1</P>
+          <P Name="isAutoLimits" Class="logical">1</P>
+          <P Name="limits" Class="double">[-914.1, 201.8, -3314.9, 490.3]</P>
+        </Object>
+      </Object>
+      <Object PropName="Map" ObjectID="10" ClassName="Simulink.record.internal.MapPlotPreferences">
+        <P Name="Type" Class="char">Street</P>
+      </Object>
+    </Object>
+    <P Name="CanvasColor" Ref="bdmxdata:CanvasColor_263"/>
+    <P Name="VisualizationBindings">{&quot;xyplotplugin&quot;:{&quot;info&quot;:[{&quot;series&quot;:[{&quot;bindingParametersList&quot;:[{&quot;parameter&quot;:&quot;X-Axis&quot;,&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;Bias&quot;},{&quot;parameter&quot;:&quot;Y-Axis&quot;,&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;Bias1&quot;}],&quot;seriesID&quot;:0}],&quot;subplotID&quot;:1}]}}</P>
+    <P Name="CompatibilityTag">XY</P>
+  </Block>
+  <Block BlockType="Record" Name="XY Graph2" SID="272">
+    <PortCounts in="2"/>
+    <P Name="Position">[1010, 609, 1090, 676]</P>
+    <P Name="ZOrder">307</P>
+    <P Name="NumPorts" Ref="bdmxdata:NumPorts_272"/>
+    <P Name="FileSettingsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;excelSettings&quot;:{&quot;content&quot;:{},&quot;type&quot;:&quot;Streamout.ExcelSettings&quot;}},&quot;type&quot;:&quot;Streamout.FileSettingStorage&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <P Name="FrameSettings" Ref="bdmxdata:FrameSettings_272"/>
+    <P Name="Layout">[1 1]</P>
+    <P Name="SignalsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;signals&quot;:[{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#a2142f&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:1,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;MATLAB Function1:1&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;},{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#139fff&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:2,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;MATLAB Function1:2&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;}]},&quot;type&quot;:&quot;RecordBlkView.InputSignals&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <Object PropName="PlotPreferences" ObjectID="11" ClassName="Simulink.record.internal.PlotPreferences">
+      <Object PropName="Time" ObjectID="12" ClassName="Simulink.record.internal.TimePlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="TicksPosition" Class="char">Outside</P>
+        <P Name="TickLabels" Class="char">All</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="LegendPosition" Class="char">TopLeft</P>
+        <P Name="Markers" Class="char">Hide</P>
+        <P Name="GridLines" Class="char">All</P>
+        <P Name="PlotBorder" Class="char">Show</P>
+        <P Name="UpdateMode" Class="char">Wrap</P>
+        <P Name="TimeSpan" Class="char">Auto</P>
+        <P Name="TLimits" Class="double">[0.0, 301.0]</P>
+        <P Name="YLimits" Class="double">[-3.0, 3.0]</P>
+        <P Name="ScaleAtStop" Class="logical">1</P>
+      </Object>
+      <Object PropName="XY" ObjectID="13" ClassName="Simulink.record.internal.XYPlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="Line" Class="char">Hide</P>
+        <P Name="LineColor" Class="char">YColor</P>
+        <P Name="Markers" Class="char">Show</P>
+        <P Name="MarkerBorder" Class="char">XColor</P>
+        <P Name="MarkerFill" Class="char">YColor</P>
+        <P Name="MarkerSize" Class="double">3.0</P>
+        <P Name="TrendLine" Class="char">Hide</P>
+        <P Name="TrendLineColor" Class="double">[1.0, 0.0, 0.0]</P>
+        <P Name="TrendLineWeight" Class="double">2.5</P>
+        <P Name="TrendLineType" Class="char">Linear</P>
+        <P Name="PolynomialOrder" Class="double">3.0</P>
+        <P Name="GridLines" Class="char">On</P>
+        <Object PropName="LocalXYSettings" ObjectID="14" ClassName="Simulink.record.internal.LocalXYSettings">
+          <P Name="SubPlotID" Class="int32">1</P>
+          <P Name="isAutoLimits" Class="logical">1</P>
+          <P Name="limits" Class="double">[-275.1, 66.8, -1113.6, -89.3]</P>
+        </Object>
+      </Object>
+      <Object PropName="Map" ObjectID="15" ClassName="Simulink.record.internal.MapPlotPreferences">
+        <P Name="Type" Class="char">Street</P>
+      </Object>
+    </Object>
+    <P Name="CanvasColor" Ref="bdmxdata:CanvasColor_272"/>
+    <P Name="VisualizationBindings">{&quot;xyplotplugin&quot;:{&quot;info&quot;:[{&quot;series&quot;:[{&quot;bindingParametersList&quot;:[{&quot;parameter&quot;:&quot;X-Axis&quot;,&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;MATLAB Function1:1&quot;},{&quot;parameter&quot;:&quot;Y-Axis&quot;,&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;MATLAB Function1:2&quot;}],&quot;seriesID&quot;:0}],&quot;subplotID&quot;:1}]}}</P>
+    <P Name="CompatibilityTag">XY</P>
+  </Block>
+  <Block BlockType="Record" Name="XY Graph3" SID="283">
+    <PortCounts in="2"/>
+    <P Name="Position">[1160, 944, 1240, 1011]</P>
+    <P Name="ZOrder">318</P>
+    <P Name="NumPorts" Ref="bdmxdata:NumPorts_283"/>
+    <P Name="FileSettingsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;excelSettings&quot;:{&quot;content&quot;:{},&quot;type&quot;:&quot;Streamout.ExcelSettings&quot;}},&quot;type&quot;:&quot;Streamout.FileSettingStorage&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <P Name="FrameSettings" Ref="bdmxdata:FrameSettings_283"/>
+    <P Name="Layout">[1 1]</P>
+    <P Name="SignalsInternal">{&quot;entries&quot;:[{&quot;content&quot;:{&quot;signals&quot;:[{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#a2142f&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:1,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;RoadTracker:1&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;},{&quot;content&quot;:{&quot;blockPath&quot;:[],&quot;dimensions&quot;:[1],&quot;domain&quot;:&quot;&quot;,&quot;lineColor&quot;:&quot;#139fff&quot;,&quot;plots&quot;:[ 1 ],&quot;port&quot;:2,&quot;sid&quot;:[&quot;&quot;],&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;RoadTracker:2&quot;},&quot;type&quot;:&quot;RecordBlkView.Signal&quot;,&quot;uuid&quot;:&quot;&quot;}]},&quot;type&quot;:&quot;RecordBlkView.InputSignals&quot;,&quot;uuid&quot;:&quot;&quot;}],&quot;packageUris&quot;:[&quot;http:\/\/schema.mathworks.com\/mf0\/streamout_blocks\/R2020a&quot;],&quot;version&quot;:&quot;1.0&quot;}</P>
+    <Object PropName="PlotPreferences" ObjectID="16" ClassName="Simulink.record.internal.PlotPreferences">
+      <Object PropName="Time" ObjectID="17" ClassName="Simulink.record.internal.TimePlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="TicksPosition" Class="char">Outside</P>
+        <P Name="TickLabels" Class="char">All</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="LegendPosition" Class="char">TopLeft</P>
+        <P Name="Markers" Class="char">Hide</P>
+        <P Name="GridLines" Class="char">All</P>
+        <P Name="PlotBorder" Class="char">Show</P>
+        <P Name="UpdateMode" Class="char">Wrap</P>
+        <P Name="TimeSpan" Class="char">Auto</P>
+        <P Name="TLimits" Class="double">[0.0, 301.0]</P>
+        <P Name="YLimits" Class="double">[-3.0, 3.0]</P>
+        <P Name="ScaleAtStop" Class="logical">1</P>
+      </Object>
+      <Object PropName="XY" ObjectID="18" ClassName="Simulink.record.internal.XYPlotPreferences">
+        <P Name="TicksColor" Class="double">[0.0, 0.0, 0.0]</P>
+        <P Name="PlotColor" Class="double">[1.0, 1.0, 1.0]</P>
+        <P Name="GridColor" Class="double">[0.81568627450980391, 0.82352941176470584, 0.82745098039215681]</P>
+        <P Name="Line" Class="char">Hide</P>
+        <P Name="LineColor" Class="char">YColor</P>
+        <P Name="Markers" Class="char">Show</P>
+        <P Name="MarkerBorder" Class="char">XColor</P>
+        <P Name="MarkerFill" Class="char">YColor</P>
+        <P Name="MarkerSize" Class="double">3.0</P>
+        <P Name="TrendLine" Class="char">Hide</P>
+        <P Name="TrendLineColor" Class="double">[1.0, 0.0, 0.0]</P>
+        <P Name="TrendLineWeight" Class="double">2.5</P>
+        <P Name="TrendLineType" Class="char">Linear</P>
+        <P Name="PolynomialOrder" Class="double">3.0</P>
+        <P Name="GridLines" Class="char">On</P>
+        <Object PropName="LocalXYSettings" ObjectID="19" ClassName="Simulink.record.internal.LocalXYSettings">
+          <P Name="SubPlotID" Class="int32">1</P>
+          <P Name="isAutoLimits" Class="logical">1</P>
+          <P Name="limits" Class="double">[-669.5, 151.9, -1691.8, -364.5]</P>
+        </Object>
+      </Object>
+      <Object PropName="Map" ObjectID="20" ClassName="Simulink.record.internal.MapPlotPreferences">
+        <P Name="Type" Class="char">Street</P>
+      </Object>
+    </Object>
+    <P Name="CanvasColor" Ref="bdmxdata:CanvasColor_283"/>
+    <P Name="VisualizationBindings">{&quot;xyplotplugin&quot;:{&quot;info&quot;:[{&quot;series&quot;:[{&quot;bindingParametersList&quot;:[{&quot;parameter&quot;:&quot;X-Axis&quot;,&quot;signalID&quot;:1,&quot;signalName&quot;:&quot;RoadTracker:1&quot;},{&quot;parameter&quot;:&quot;Y-Axis&quot;,&quot;signalID&quot;:2,&quot;signalName&quot;:&quot;RoadTracker:2&quot;}],&quot;seriesID&quot;:0}],&quot;subplotID&quot;:1}]}}</P>
+    <P Name="CompatibilityTag">XY</P>
+  </Block>
   <Line>
     <P Name="ZOrder">385</P>
     <P Name="Src">103#out:3</P>
-    <P Name="Points">[28, 0; 0, 50]</P>
+    <P Name="Points">[19, 0; 0, 153; -51, 0; 0, 47]</P>
     <Branch>
-      <P Name="ZOrder">555</P>
-      <P Name="Points">[0, 100]</P>
-      <P Name="Dst">256#in:1</P>
+      <P Name="ZOrder">583</P>
+      <P Name="Dst">260#in:1</P>
     </Branch>
     <Branch>
-      <P Name="ZOrder">554</P>
-      <P Name="Dst">244#in:1</P>
+      <P Name="ZOrder">582</P>
+      <P Name="Points">[0, 50]</P>
+      <P Name="Dst">256#in:1</P>
     </Branch>
   </Line>
   <Line>
@@ -2608,30 +5259,31 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
   <Line>
     <P Name="ZOrder">534</P>
     <P Name="Src">234#out:1</P>
+    <P Name="Points">[73, 0; 0, -5]</P>
     <P Name="Dst">103#in:1</P>
   </Line>
   <Line>
     <P Name="ZOrder">535</P>
     <P Name="Src">235#out:1</P>
-    <P Name="Points">[88, 0; 0, -15]</P>
+    <P Name="Points">[73, 0; 0, -15]</P>
     <P Name="Dst">103#in:2</P>
   </Line>
   <Line>
     <P Name="ZOrder">536</P>
     <P Name="Src">236#out:1</P>
-    <P Name="Points">[93, 0; 0, -25]</P>
+    <P Name="Points">[75, 0; 0, -25]</P>
     <P Name="Dst">103#in:3</P>
   </Line>
   <Line>
     <P Name="ZOrder">537</P>
     <P Name="Src">237#out:1</P>
-    <P Name="Points">[137, 0; 0, -40]</P>
+    <P Name="Points">[125, 0; 0, -40]</P>
     <P Name="Dst">103#in:4</P>
   </Line>
   <Line>
     <P Name="ZOrder">538</P>
     <P Name="Src">238#out:1</P>
-    <P Name="Points">[106, 0; 0, -55]</P>
+    <P Name="Points">[21, 0; 0, -55]</P>
     <P Name="Dst">103#in:5</P>
   </Line>
   <Line>
@@ -2664,14 +5316,444 @@ __MWOPC_PART_BEGIN__ /simulink/systems/system_root.xml
   <Line>
     <P Name="ZOrder">550</P>
     <P Name="Src">247#out:1</P>
-    <P Name="Points">[35, 0; 0, 10]</P>
+    <P Name="Points">[35, 0; 0, -25]</P>
     <P Name="Dst">249#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">585</P>
+    <P Name="Src">259#out:1</P>
+    <P Name="Points">[18, 0; 0, 25; 79, 0]</P>
+    <Branch>
+      <P Name="ZOrder">594</P>
+      <P Name="Points">[0, -80]</P>
+      <P Name="Dst">266#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">593</P>
+      <P Name="Dst">261#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">586</P>
+    <P Name="Src">259#out:2</P>
+    <P Name="Points">[18, 0; 0, 73; 75, 0; 0, -23]</P>
+    <Branch>
+      <P Name="ZOrder">607</P>
+      <P Name="Points">[0, -20; 9, 0; 0, -110]</P>
+      <P Name="Dst">266#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">591</P>
+      <P Name="Dst">262#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">587</P>
+    <P Name="Src">261#out:1</P>
+    <P Name="Points">[8, 0]</P>
+    <Branch>
+      <P Name="ZOrder">606</P>
+      <P Name="Points">[0, -3; 10, 0; 0, -57]</P>
+      <P Name="Dst">269#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">605</P>
+      <P Name="Points">[51, 0; 0, -20]</P>
+      <P Name="Dst">274#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">588</P>
+    <P Name="Src">262#out:1</P>
+    <P Name="Points">[25, 0; 0, -40; 10, 0]</P>
+    <Branch>
+      <P Name="ZOrder">604</P>
+      <P Name="Points">[0, -52; -24, 0; 0, -18]</P>
+      <P Name="Dst">269#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">603</P>
+      <P Name="Points">[0, 10; 15, 0]</P>
+      <P Name="Dst">275#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">589</P>
+    <P Name="Src">264#out:1</P>
+    <P Name="Points">[4, 0; 0, 45]</P>
+    <P Name="Dst">262#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">590</P>
+    <P Name="Src">265#out:1</P>
+    <P Name="Points">[2, 0; 0, 70]</P>
+    <P Name="Dst">261#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">599</P>
+    <P Name="Src">260#out:2</P>
+    <P Name="Points">[15, 0; 0, 25]</P>
+    <P Name="Dst">267#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">600</P>
+    <P Name="Src">267#out:1</P>
+    <P Name="Points">[23, 0; 0, 20; 1, 0]</P>
+    <Branch>
+      <P Name="ZOrder">602</P>
+      <P Name="Points">[0, 55]</P>
+      <P Name="Dst">244#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">601</P>
+      <P Name="Points">[11, 0]</P>
+      <Branch>
+        <P Name="ZOrder">628</P>
+        <P Name="Points">[0, 115]</P>
+        <P Name="Dst">279#in:2</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">627</P>
+        <P Name="Dst">259#in:2</P>
+      </Branch>
+    </Branch>
   </Line>
   <Line>
     <P Name="ZOrder">551</P>
     <P Name="Src">248#out:1</P>
-    <P Name="Dst">249#in:2</P>
+    <P Name="Points">[15, 0]</P>
+    <Branch>
+      <P Name="ZOrder">610</P>
+      <P Name="Points">[0, 40]</P>
+      <P Name="Dst">270#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">609</P>
+      <P Name="Points">[40, 0; 0, -35]</P>
+      <P Name="Dst">249#in:2</P>
+    </Branch>
   </Line>
+  <Line>
+    <P Name="ZOrder">611</P>
+    <P Name="Src">271#out:1</P>
+    <P Name="Points">[15, 0; 0, 90; 5, 0]</P>
+    <Branch>
+      <P Name="ZOrder">626</P>
+      <P Name="Points">[8, 0; 0, 135]</P>
+      <P Name="Dst">279#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">625</P>
+      <P Name="Dst">259#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">612</P>
+    <P Name="Src">270#out:1</P>
+    <P Name="Points">[5, 0]</P>
+    <P Name="Dst">272#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">613</P>
+    <P Name="Src">270#out:2</P>
+    <P Name="Points">[10, 0; 0, -35]</P>
+    <P Name="Dst">272#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">614</P>
+    <P Name="Src">270#out:3</P>
+    <P Name="Points">[10, 0]</P>
+    <P Name="Dst">273#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">619</P>
+    <P Name="Src">275#out:1</P>
+    <P Name="Points">[27, 0]</P>
+    <Branch>
+      <P Name="ZOrder">624</P>
+      <P Name="Points">[0, 65]</P>
+      <P Name="Dst">277#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">623</P>
+      <P Name="Points">[1, 0; 0, -35]</P>
+      <P Name="Dst">263#in:2</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">620</P>
+    <P Name="Src">274#out:1</P>
+    <P Name="Points">[15, 0]</P>
+    <Branch>
+      <P Name="ZOrder">622</P>
+      <P Name="Points">[0, -22; -24, 0; 0, -23]</P>
+      <P Name="Dst">276#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">621</P>
+      <P Name="Points">[5, 0; 0, 20]</P>
+      <P Name="Dst">263#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">629</P>
+    <P Name="Src">282#out:1</P>
+    <P Name="Points">[19, 0]</P>
+    <Branch>
+      <P Name="ZOrder">692</P>
+      <P Name="Points">[0, -39; -141, 0; 0, 569]</P>
+      <P Name="Dst">305#in:5</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">689</P>
+      <P Name="Points">[30, 0; 0, -10]</P>
+      <P Name="Dst">279#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">630</P>
+    <P Name="Src">281#out:1</P>
+    <P Name="Points">[41, 0; 0, -55]</P>
+    <P Name="Dst">279#in:5</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">631</P>
+    <P Name="Src">280#out:1</P>
+    <P Name="Points">[3, 0]</P>
+    <Branch>
+      <P Name="ZOrder">668</P>
+      <P Name="Points">[24, 0; 0, -30]</P>
+      <P Name="Dst">279#in:4</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">667</P>
+      <P Name="Points">[0, 111; -42, 0; 0, 154; 29, 0]</P>
+      <Branch>
+        <P Name="ZOrder">694</P>
+        <P Name="Points">[0, 250]</P>
+        <P Name="Dst">305#in:6</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">693</P>
+        <P Name="Dst">299#in:5</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">632</P>
+    <P Name="Src">279#out:1</P>
+    <P Name="Points">[23, 0]</P>
+    <Branch>
+      <P Name="ZOrder">663</P>
+      <P Name="Points">[10, 0]</P>
+      <Branch>
+        <P Name="ZOrder">648</P>
+        <P Name="Dst">283#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">649</P>
+        <P Name="Points">[0, -20]</P>
+        <P Name="Dst">291#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">662</P>
+      <P Name="Points">[0, -28; -277, 0; 0, 328; 9, 0]</P>
+      <Branch>
+        <P Name="ZOrder">685</P>
+        <P Name="Points">[0, 215]</P>
+        <P Name="Dst">305#in:3</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">684</P>
+        <P Name="Dst">299#in:3</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">633</P>
+    <P Name="Src">279#out:2</P>
+    <P Name="Points">[32, 0]</P>
+    <Branch>
+      <P Name="ZOrder">665</P>
+      <P Name="Points">[0, 159; 92, 0; 0, 215; -268, 0]</P>
+      <Branch>
+        <P Name="ZOrder">687</P>
+        <P Name="Points">[-7, 0; 0, 141]</P>
+        <P Name="Dst">305#in:4</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">686</P>
+        <P Name="Points">[0, -79]</P>
+        <P Name="Dst">299#in:4</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">664</P>
+      <P Name="Points">[20, 0; 0, 10; 21, 0]</P>
+      <Branch>
+        <P Name="ZOrder">647</P>
+        <P Name="Points">[0, 20]</P>
+        <P Name="Dst">292#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">646</P>
+        <P Name="Dst">283#in:2</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">635</P>
+    <P Name="Src">279#out:4</P>
+    <P Name="Points">[19, 0; 0, 33; -58, 0; 0, 22]</P>
+    <Branch>
+      <P Name="ZOrder">638</P>
+      <P Name="Points">[0, 8; -60, 0; 0, 32]</P>
+      <P Name="Dst">287#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">637</P>
+      <P Name="Dst">285#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">636</P>
+    <P Name="Src">279#out:3</P>
+    <P Name="Points">[62, 0; 0, 49]</P>
+    <Branch>
+      <P Name="ZOrder">660</P>
+      <P Name="Points">[0, 21]</P>
+      <Branch>
+        <P Name="ZOrder">641</P>
+        <P Name="Points">[0, 40]</P>
+        <P Name="Dst">288#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">640</P>
+        <P Name="Dst">286#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">659</P>
+      <P Name="Points">[-84, 0; 0, 47; -247, 0; 0, 134; 41, 0]</P>
+      <Branch>
+        <P Name="ZOrder">683</P>
+        <P Name="Points">[0, 210]</P>
+        <P Name="Dst">305#in:2</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">682</P>
+        <P Name="Dst">299#in:2</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">653</P>
+    <P Name="Src">294#out:1</P>
+    <P Name="Dst">304#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">654</P>
+    <P Name="Src">295#out:1</P>
+    <P Name="Dst">296#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">655</P>
+    <P Name="Src">296#out:1</P>
+    <P Name="Points">[10, 0]</P>
+    <Branch>
+      <P Name="ZOrder">657</P>
+      <P Name="Points">[0, 26; -134, 0; 0, 12]</P>
+      <Branch>
+        <P Name="ZOrder">681</P>
+        <P Name="Points">[-24, 0; 0, 217]</P>
+        <P Name="Dst">305#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">680</P>
+        <P Name="Points">[0, 12]</P>
+        <P Name="Dst">299#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">656</P>
+      <P Name="Dst">297#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">669</P>
+    <P Name="Src">300#out:1</P>
+    <P Name="Points">[41, 0]</P>
+    <Branch>
+      <P Name="ZOrder">697</P>
+      <P Name="Points">[0, 230]</P>
+      <P Name="Dst">305#in:7</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">696</P>
+      <P Name="Points">[12, 0; 0, -25]</P>
+      <P Name="Dst">299#in:6</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">670</P>
+    <P Name="Src">299#out:2</P>
+    <P Name="Points">[22, 0; 0, 20]</P>
+    <P Name="Dst">301#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">671</P>
+    <P Name="Src">299#out:1</P>
+    <P Name="Points">[12, 0]</P>
+    <Branch>
+      <P Name="ZOrder">679</P>
+      <P Name="Points">[0, 144; -491, 0; 0, -214]</P>
+      <P Name="Dst">303#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">678</P>
+      <P Name="Points">[3, 0; 0, 20]</P>
+      <P Name="Dst">302#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">677</P>
+    <P Name="Src">303#out:1</P>
+    <P Name="Points">[30, 0]</P>
+    <P Name="Dst">304#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">698</P>
+    <P Name="Src">305#out:1</P>
+    <P Name="Points">[30, 0]</P>
+    <Branch>
+      <P Name="ZOrder">700</P>
+      <P Name="Points">[0, -65]</P>
+      <P Name="Dst">307#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">699</P>
+      <P Name="Dst">306#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">701</P>
+    <P Name="Src">307#out:1</P>
+    <P Name="Points">[19, 0; 0, -88; -360, 0; 0, -221; 43, 0; 0, -81]</P>
+    <P Name="Dst">279#in:6</P>
+  </Line>
+  <Annotation SID="289">
+    <P Name="Name">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body align=&quot;left&quot; style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;left&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Courier New&apos;;&quot;&gt;t_run(end)&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</P>
+    <P Name="Position">[1166, 1132, 1233, 1148]</P>
+    <P Name="InternalMargins">[0, 0, 0, 0]</P>
+    <P Name="HorizontalAlignment">left</P>
+    <P Name="VerticalAlignment">top</P>
+    <P Name="Interpreter">rich</P>
+  </Annotation>
 </System>
 
 __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
@@ -2680,7 +5762,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
   <Object PropName="BdWindowsInfo" ObjectID="1" ClassName="Simulink.BDWindowsInfo">
     <Object PropName="WindowsInfo" ObjectID="2" ClassName="Simulink.WindowInfo">
       <P Name="IsActive" Class="logical">1</P>
-      <P Name="Location" Class="double">[0.0, 0.0, 1174.0, 1050.0]</P>
+      <P Name="Location" Class="double">[0.0, 358.0, 960.0, 692.0]</P>
       <Object PropName="ModelBrowserInfo" ObjectID="3" ClassName="Simulink.ModelBrowserInfo">
         <P Name="Visible" Class="logical">0</P>
         <P Name="DockPosition" Class="char">Left</P>
@@ -2692,28 +5774,108 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
       <Object PropName="ExplorerBarInfo" ObjectID="4" ClassName="Simulink.ExplorerBarInfo">
         <P Name="Visible" Class="logical">1</P>
       </Object>
-      <Array PropName="EditorsInfo" Type="Simulink.EditorInfo" Dimension="1*6">
+      <Array PropName="EditorsInfo" Type="Simulink.EditorInfo" Dimension="1*14">
         <Object ObjectID="5">
           <P Name="IsActive" Class="logical">1</P>
           <P Name="IsTabbed" Class="logical">1</P>
           <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
           <P Name="LoadSaveID" Class="char">0</P>
-          <P Name="Extents" Class="double">[1134.0, 580.0]</P>
-          <P Name="ZoomFactor" Class="double">1.25</P>
-          <P Name="Offset" Class="double">[141.63097716157409, 368.52277236577169]</P>
-          <P Name="SceneRectInView" Class="double">[141.63097716157409, 368.52277236577169, 907.2, 464.0]</P>
+          <P Name="Extents" Class="double">[920.0, 456.0]</P>
+          <P Name="ZoomFactor" Class="double">0.6</P>
+          <P Name="Offset" Class="double">[71.987147510490786, 818.2862012236717]</P>
+          <P Name="SceneRectInView" Class="double">[71.987147510490786, 818.2862012236717, 1533.3333333333335, 760.0]</P>
         </Object>
         <Object ObjectID="6">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
           <P Name="LoadSaveID" Class="char">103</P>
-          <P Name="Extents" Class="double">[1134.0, 580.0]</P>
-          <P Name="ZoomFactor" Class="double">1.25</P>
-          <P Name="Offset" Class="double">[-46.011661846399619, -44.738094415785483]</P>
-          <P Name="SceneRectInView" Class="double">[-46.011661846399619, -44.738094415785483, 907.2, 464.0]</P>
+          <P Name="Extents" Class="double">[1219.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[-140.85256503835302, -135.09509148222534]</P>
+          <P Name="SceneRectInView" Class="double">[-140.85256503835302, -135.09509148222534, 1219.0, 602.0]</P>
         </Object>
         <Object ObjectID="7">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">259</P>
+          <P Name="Extents" Class="double">[1219.0, 814.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="8">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">270</P>
+          <P Name="Extents" Class="double">[1219.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="9">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">305</P>
+          <P Name="Extents" Class="double">[920.0, 456.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="10">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">299</P>
+          <P Name="Extents" Class="double">[920.0, 456.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="11">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">279</P>
+          <P Name="Extents" Class="double">[920.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="12">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">283</P>
+          <P Name="Extents" Class="double">[920.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="13">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">263</P>
+          <P Name="Extents" Class="double">[1219.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="14">
+          <P Name="IsActive" Class="logical">0</P>
+          <P Name="IsTabbed" Class="logical">0</P>
+          <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
+          <P Name="LoadSaveID" Class="char">272</P>
+          <P Name="Extents" Class="double">[1219.0, 602.0]</P>
+          <P Name="ZoomFactor" Class="double">1.0</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+          <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
+        </Object>
+        <Object ObjectID="15">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
@@ -2723,7 +5885,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[0.0, 0.0]</P>
           <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
         </Object>
-        <Object ObjectID="8">
+        <Object ObjectID="16">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
@@ -2733,7 +5895,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[0.0, 0.0]</P>
           <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
         </Object>
-        <Object ObjectID="9">
+        <Object ObjectID="17">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">StudioAdapterBlock</P>
@@ -2743,7 +5905,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Offset" Class="double">[0.0, 0.0]</P>
           <P Name="SceneRectInView" Class="double">[0.0, 0.0, 0.0, 0.0]</P>
         </Object>
-        <Object ObjectID="10">
+        <Object ObjectID="18">
           <P Name="IsActive" Class="logical">0</P>
           <P Name="IsTabbed" Class="logical">0</P>
           <P Name="ViewObjType" Class="char">SimulinkSubsys</P>
@@ -2755,7 +5917,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
         </Object>
       </Array>
       <Array PropName="DockComponentsInfo" Type="Simulink.DockComponentInfo" Dimension="1*2">
-        <Object ObjectID="11">
+        <Object ObjectID="19">
           <P Name="Type" Class="char">GLUE2:PropertyInspector</P>
           <P Name="ID" Class="char">Property Inspector</P>
           <P Name="Visible" Class="logical">0</P>
@@ -2767,7 +5929,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Height" Class="int32">480</P>
           <P Name="Minimized" Class="char">Unset</P>
         </Object>
-        <Object ObjectID="12">
+        <Object ObjectID="20">
           <P Name="Type" Class="char">Simulink:Editor:ReferencedFiles</P>
           <P Name="ID" Class="char">Referenced Files</P>
           <P Name="Visible" Class="logical">0</P>
@@ -2781,7 +5943,7 @@ __MWOPC_PART_BEGIN__ /simulink/windowsInfo.xml
           <P Name="Minimized" Class="char">Unset</P>
         </Object>
       </Array>
-      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAC9AAAB+PwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAABgAFMAaQBtAHUAbABpAG4AawA6AEUAZABpAHQAbwByADoAUgBlAGYAZQByAGUAbgBjAGUAZABGAGkAbABlAHMALwBSAGUAZgBlAHIAZQBuAGMAZQBkACAARgBpAGwAZQBzAAAAAAD/////AAAAjAD///8AAAABAAAAAAAAAAD8AgAAAAH7AAAAVABHAEwAVQBFADIAOgBQAHIAbwBwAGUAcgB0AHkASQBuAHMAcABlAGMAdABvAHIALwBQAHIAbwBwAGUAcgB0AHkAIABJAG4AcwBwAGUAYwB0AG8AcgAAAAAA/////wAAAawA////AAAAAwAABJQAAADm/AEAAAAB/AAAAAAAAASUAAACeQD////6AAAAAAEAAAAC+/////8BAAAAAP////8AAAJ5AP////v/////AAAAAAD/////AAABUwD///8AAASUAAACgQAAAAEAAAACAAAAAQAAAAL8AAAAAA==</P>
+      <P Name="WindowState" Class="char">AAAA/wAAAAD9AAAAAwAAAAAAAAC9AAAB+PwCAAAABPsAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAAAAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP////sAAABgAFMAaQBtAHUAbABpAG4AawA6AEUAZABpAHQAbwByADoAUgBlAGYAZQByAGUAbgBjAGUAZABGAGkAbABlAHMALwBSAGUAZgBlAHIAZQBuAGMAZQBkACAARgBpAGwAZQBzAAAAAAD/////AAAAjAD///8AAAABAAAAAAAAAAD8AgAAAAH7AAAAVABHAEwAVQBFADIAOgBQAHIAbwBwAGUAcgB0AHkASQBuAHMAcABlAGMAdABvAHIALwBQAHIAbwBwAGUAcgB0AHkAIABJAG4AcwBwAGUAYwB0AG8AcgAAAAAA/////wAAAawA////AAAAAwAAA74AAADQ/AEAAAAC/AAAAAAAAASUAAAAAAD////6/////wEAAAAA+/////8AAAAAAAAAA74AAAJ5AP///wAAA74AAAIFAAAAAQAAAAIAAAABAAAAAvwAAAAA</P>
       <Array PropName="PersistedApps" Type="Cell" Dimension="0*1"/>
       <P Name="WindowUuid" Class="char">9cd62a3f-48b6-42ad-8d08-4bfbffffafb2</P>
     </Object>
