@@ -13,6 +13,13 @@ busTime = eBus.Time(:);
 busE = double(eBus.Data(:)); busN = double(nBus.Data(:));
 assert(busTime(end)>=manualStopTime-0.11 && all(isfinite([busE;busN])), ...
     'Неполный прогон или нечисловые координаты.');
+referenceFile = fullfile(dataDir,'reference','Location.csv');
+if ~isfile(referenceFile)
+    fprintf('Прогон завершён. Для сравнения с GPS добавьте reference/Location.csv.\n');
+    return
+end
+L = readtable(referenceFile,'VariableNamingRule','preserve');
+tl = L.("Time (s)");
 busAccuracy = L.("Horizontal Accuracy (m)");
 busMask = isfinite(tl) & tl>=t0raw & tl<=t0raw+busTime(end) ...
     & busAccuracy>=0 & busAccuracy<20 & isfinite(L.("Latitude (°)")) ...

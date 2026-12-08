@@ -1,0 +1,2 @@
+StartCSV_s,Latitude_deg,Longitude_deg,Heading_deg,StartArc
+75.01,55.72630034050915,37.828489042162914,194.37712071205,994

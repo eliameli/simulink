@@ -4,15 +4,15 @@ mapDir = fullfile(binsDir,'osm_map');
 dataDir = fullfile(binsDir,'data','bus_247');
 addpath(mapDir,fileparts(mfilename('fullpath')));
 
-t0raw = 75.01;
-lat0 = 55.72630034050915;
-lon0 = 37.828489042162914;
-startArc = 994;
+startConfig = readtable(fullfile(dataDir,'Start.txt'),'Delimiter',',');
+assert(height(startConfig)==1 && all(isfinite(startConfig{1,:})), ...
+    'В Start.txt ожидается одна строка начальных условий.');
+t0raw = startConfig.StartCSV_s;
+lat0 = startConfig.Latitude_deg;
+lon0 = startConfig.Longitude_deg;
+startArc = startConfig.StartArc;
+startHeading = startConfig.Heading_deg;
 phoneForward = [0 1 0];
-
-if ~exist('showGPSReference','var')
-    showGPSReference = true;
-end
 
 %% ИМУ и начальные условия
 A = readtable(fullfile(dataDir,'Accelerometer.csv'),'VariableNamingRule','preserve');
@@ -60,57 +60,28 @@ roadData = [net.x(net.s), net.y(net.s), net.dx, net.dy, ...
 % В этой системе координат введённая стартовая точка имеет EN = [0 0].
 % Проецируем только эту точку на вручную выбранное направленное ребро.
 r = roadData(startArc,:);
-assert(abs(mod(r(6)-194.3771+180,360)-180)<0.02, ...
+assert(abs(mod(r(6)-startHeading+180,360)-180)<0.02, ...
     'Проверь версию карты и нумерацию стартовой дуги bus_247.');
 fraction = max(0,min(1,-dot(r(1:2),r(3:4))/r(5)^2));
 roadStart = [startArc, fraction*r(5)];
 eastStart  = r(1) + fraction*r(3);
 northStart = r(2) + fraction*r(4);
-psi0 = -deg2rad(r(6));               % в модели course = -psi
+psi0 = -deg2rad(startHeading);               % в модели course = -psi
 
 %% Скалярная скорость для groundVelocity и RoadTracker
-L = readtable(fullfile(dataDir,'Location.csv'),'VariableNamingRule','preserve');
-tl = L.("Time (s)");
-v = L.("Velocity (m/s)");
-if ~isnumeric(v), v = str2double(string(v)); end
-
-ok = isfinite(tl) & isfinite(v) & v>=0;
-[ts,k] = unique(tl(ok),'last');
-vs = v(ok);
-vs = vs(k);
-assert(numel(ts)>=2 && any(ts>=t0raw & ts<=t0raw+t(end)), ...
-       'Нет пригодной скорости для прогона.');
-
-% Между измерениями удерживаем последнюю поступившую скорость.
-speed = zeros(size(t));
-q = t0raw+t >= ts(1);
-speed(q) = interp1(ts,vs,min(t0raw+t(q),ts(end)),'previous');
+speedInput = readtable(fullfile(dataDir,'Speed.csv'));
+assert(height(speedInput)==numel(t) && all(abs(speedInput.ModelTime_s-t)<1e-8), ...
+    'Speed.csv должен покрывать всю шкалу модели с шагом 0.01 с.');
+speed = speedInput.Speed_mps;
+assert(all(isfinite(speed) & speed>=0),'Недопустимое значение скорости.');
 gps_speed = setinterpmethod(timeseries(speed,t),'zoh');
 
-%% Координаты только для отдельного графика GPS_Filter
-td = 0;
-plotData = [0 0 0];
-if showGPSReference
-    lat = L.("Latitude (°)");
-    lon = L.("Longitude (°)");
-    ok = isfinite(tl) & isfinite(lat) & isfinite(lon) ...
-       & tl>t0raw & tl<=t0raw+t(end);
-    [tg,k] = unique(tl(ok)-t0raw,'last');
-    lat = lat(ok);
-    lon = lon(ok);
-    [E,N] = wgs84_to_enu(lat(k),lon(k),0,lat0,lon0,0);
-    td = [td; tg];
-    plotData = [plotData; tg,E,N];
-end
-if td(end)<t(end)
-    td(end+1,1) = t(end);
-    plotData(end+1,:) = plotData(end,:);
-end
-gps_filter_in = setinterpmethod(timeseries(plotData,td),'zoh');
+% Боковой канал отображения отключён. Эталон читается после sim.
+gps_filter_in = setinterpmethod(timeseries(zeros(2,3),[0;t(end)]),'zoh');
 
 % Совместимость с копией, где остались боковые блоки старой привязки.
 gpsFixIndex = timeseries([0;0],[0;t(end)]);
 fixes = zeros(1,6);
 
 fprintf('Старт %.1f с CSV | дуга %d | смещение %.3f м | курс %.2f°\n', ...
-        t0raw,startArc,roadStart(2),mod(r(6),360));
+        t0raw,startArc,roadStart(2),mod(startHeading,360));
