@@ -34,5 +34,24 @@ try
 catch ex
     assert(~isempty(strfind(ex.message,'10 м')));
 end
+% A degree-two split on a straight one-way road is one choice.
+trip.pose = [0 0];
+trip.course(:) = 0;
+for fork = [false true]
+    fid = fopen(fullfile(folder,'map.osm'),'w');
+    fprintf(fid,['<osm><node id="1" lat="-0.002" lon="0"/>' ...
+        '<node id="2" lat="0" lon="0"/><node id="3" lat="0.002" lon="0"/>' ...
+        '<node id="4" lat="0.002" lon="0.00001"/>' ...
+        '<way id="5"><nd ref="1"/><nd ref="2"/><nd ref="3"/>' ...
+        '<tag k="highway" v="residential"/><tag k="oneway" v="yes"/></way>']);
+    if fork
+        fprintf(fid,['<way id="6"><nd ref="2"/><nd ref="4"/>' ...
+            '<tag k="highway" v="residential"/><tag k="oneway" v="yes"/></way>']);
+    end
+    fprintf(fid,'</osm>');
+    fclose(fid);
+    roads = nav_roads(folder,trip,[]);
+    assert(roads.ambiguous==fork && size(roads.candidates,1)==2+fork);
+end
 disp('Start tests passed.');
 end

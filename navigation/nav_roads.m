@@ -71,7 +71,16 @@ for i = 1:numel(arcs)
 end
 roads.candidates = sortrows(candidates,[5 4 1]);
 best = roads.candidates(1,:);
-roads.ambiguous = numel(arcs)>1 && roads.candidates(2,5)-best(5)<3;
+% Keep alternative offsets visible. Only distinct road choices are ambiguous.
+roads.ambiguous = false;
+for i = 2:size(roads.candidates,1)
+    other = roads.candidates(i,:);
+    if other(5)-best(5)>=3, break; end
+    if ~sameContinuation(net,best(1),other(1))
+        roads.ambiguous = true;
+        break
+    end
+end
 if roads.ambiguous
     warning('navigation:uncertainStart', ...
         'Старт неоднозначен. Показан один из вариантов, проверьте candidates.');
@@ -83,6 +92,22 @@ trip.heading = best(3);
 trip.course = trip.course-trip.course(1)+deg2rad(trip.heading);
 fprintf('В радиусе 10 м найдено дуг: %d. Выбрана %d, курс %.2f°, поправка старта %.2f м.\n', ...
     numel(arcs),arc,trip.heading,best(4));
+end
+
+function same = sameContinuation(net,a,b)
+same = false;
+if abs(mod(net.heading(a)-net.heading(b)+180,360)-180)>1
+    return
+end
+if net.t(b)==net.s(a)
+    [a,b] = deal(b,a);
+end
+node = net.t(a);
+if node~=net.s(b) || net.s(a)==net.t(b), return; end
+% Exclude the reverse arcs of the two segments, but retain forks and merges.
+outgoing = find(net.s==node & net.t~=net.s(a));
+incoming = find(net.t==node & net.s~=net.t(b));
+same = isequal(outgoing,b) && isequal(incoming,a);
 end
 
 function cost = replayCost(data,start,v,course,ds)
