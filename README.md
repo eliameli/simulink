@@ -1,3 +1,5 @@
+**Запуск новых поездок в MATLAB** — [run_navigation и шаблон Excel](bins/teacher_model/NAVIGATION.md).
+
 # GPS-free навигация: dead reckoning + привязка к карте (Simulink, v0)
 
 Учебный проект: имитация инерциального датчика (акселерометр + гироскоп)
