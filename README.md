@@ -1,3 +1,5 @@
+**Новый запуск по одной стартовой точке** — [navigation/run_trip.m и инструкция](navigation/README.md).
+
 **Запуск новых поездок в MATLAB** — [run_navigation и шаблон Excel](bins/teacher_model/NAVIGATION.md).
 
 # GPS-free навигация: dead reckoning + привязка к карте (Simulink, v0)

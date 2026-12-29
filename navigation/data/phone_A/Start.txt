@@ -1,0 +1,2 @@
+Latitude_deg,Longitude_deg
+55.76551088,37.70089989
