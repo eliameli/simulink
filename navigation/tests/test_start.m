@@ -53,5 +53,15 @@ for fork = [false true]
     roads = nav_roads(folder,trip,[]);
     assert(roads.ambiguous==fork && size(roads.candidates,1)==2+fork);
 end
+% Only the southbound dead end remains in range. A long drive cannot
+% be explained by that short road, even though its start is unambiguous.
+fid = fopen(fullfile(folder,'map.osm'),'w');
+fprintf(fid,['<osm><node id="1" lat="0" lon="0"/>' ...
+    '<node id="2" lat="-0.00015" lon="0"/>' ...
+    '<way id="3"><nd ref="1"/><nd ref="2"/><tag k="highway" v="residential"/>' ...
+    '<tag k="oneway" v="yes"/></way></osm>']);
+fclose(fid);
+roads = nav_roads(folder,trip,[]);
+assert(~roads.ambiguous && roads.poorFit);
 disp('Start tests passed.');
 end

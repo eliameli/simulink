@@ -85,6 +85,14 @@ if roads.ambiguous
     warning('navigation:uncertainStart', ...
         'Старт неоднозначен. Показан один из вариантов, проверьте candidates.');
 end
+% A unique candidate can still contradict the measured motion. Remove
+% the distance penalty before testing the weighted trajectory mismatch.
+roads.motionCost = best(5)-0.2*best(4);
+roads.poorFit = sum(ds)>=50 && roads.motionCost>=45;
+if roads.poorFit
+    warning('navigation:poorStartFit', ...
+        'Маршрут плохо согласуется с движением ИМУ. Проверьте старт, карту и крепление телефона.');
+end
 arc = best(1);
 roads.start = best(1:2);
 roads.origin = [x(arc),y(arc)] + best(2)/net.len(arc)*[net.dx(arc),net.dy(arc)];

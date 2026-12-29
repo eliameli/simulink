@@ -30,6 +30,8 @@ else
     [roads,trip] = nav_roads(folder,trip,mapFile);
     result.candidates = roads.candidates;
     result.ambiguous = roads.ambiguous;
+    result.poorFit = roads.poorFit;
+    result.motionCost = roads.motionCost;
     result.origin = roads.origin;
     result.map = roads.map;
     result.start = roads.start;
@@ -73,7 +75,9 @@ if nargout==0
         circle = linspace(0,2*pi,101);
         plot(10*cos(circle),10*sin(circle),'k--');
         plot(0,0,'kx');
-        if result.ambiguous
+        if result.poorFit
+            title('Плохое согласование с движением — проверьте старт');
+        elseif result.ambiguous
             title('Старт неоднозначен — показан один из вариантов');
         end
         xlabel('Восток, м'); ylabel('Север, м');
