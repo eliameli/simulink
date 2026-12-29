@@ -190,9 +190,15 @@ end
 function [h,D] = source(folder,name,optional)
 files = dir(folder);
 paths = {files(~[files.isdir]).name};
-candidates = strcat(name,{'.csv','.xlsx','.xls'});
+candidates = {[name '.csv'], [name '.xlsx'], [name '.xls']};
 if strcmp(name,'Start'), candidates{end+1}='Start.txt'; end
 matches = paths(ismember(lowerCell(paths),lowerCell(candidates)));
+csv = strcmpi(matches,candidates{1});
+if numel(matches)>1 && nnz(csv)==1 && ~strcmp(name,'Start')
+    warning('nav:PreferCSV','В %s выбран %s. Пропущены %s.', ...
+        folder,matches{csv},strjoin(matches(~csv),', '));
+    matches = matches(csv);
+end
 sheet = 1;
 if isempty(matches)
     books = paths(ismember(lowerCell(paths),{'trip.xlsx','trip.xls'}));
@@ -209,7 +215,14 @@ end
 if isempty(matches) && nargin==3 && optional
     h = {}; D = []; return
 end
-assert(numel(matches)==1,'В папке требуется один файл %s.csv, .xlsx или .xls',name);
+if isempty(matches)
+    error('nav:MissingInput', ...
+        'В папке %s не найден %s. Выберите папку самой поездки. Файлы в папке [%s].', ...
+        folder,strjoin(candidates,' или '),strjoin(paths,', '));
+elseif numel(matches)>1
+    error('nav:DuplicateInput','В папке %s оставьте один из файлов [%s].', ...
+        folder,strjoin(matches,', '));
+end
 path = fullfile(folder,matches{1});
 [~,~,ext] = fileparts(path);
 if any(strcmpi(ext,{'.xls','.xlsx'}))
