@@ -6,7 +6,7 @@ if ~exist('navigationFolder','var') || isempty(navigationFolder) || ~isfolder(na
     navigationFolder = selectedFolder;
 end
 dataDir = navigationFolder;
-navigationTrip = nav_input(dataDir,'imu');
+navigationTrip = nav_input(dataDir,'auto');
 [navigationRoads,navigationTrip] = nav_roads(dataDir,navigationTrip);
 navigationVars = trip_variables(navigationTrip,navigationRoads);
 acc_in = navigationVars.acc_in;

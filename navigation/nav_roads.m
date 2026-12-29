@@ -1,28 +1,14 @@
 function [roads,trip] = nav_roads(folder,trip,mapFile)
 % Locate the start using only the supplied pose and the road geometry.
-mapDir = fullfile(fileparts(mfilename('fullpath')),'maps');
 pose = trip.pose;
 assert(~isempty(pose),'Для RoadTracker добавьте Start.txt с широтой и долготой.');
 if nargin<3 || isempty(mapFile)
-    maps = dir(fullfile(folder,'*.osm'));
-    if isempty(maps)
-        maps = dir(fullfile(mapDir,'*.osm'));
-        use = false(size(maps));
-        for i = 1:numel(maps)
-            xml = fileread(fullfile(maps(i).folder,maps(i).name));
-            bounds = regexp(xml,'<bounds\s[^>]*>','match','once');
-            names = {'minlat','minlon','maxlat','maxlon'};
-            limits = nan(1,4);
-            for k = 1:4
-                val = regexp(bounds,[names{k} '="([^"]+)"'],'tokens','once');
-                if ~isempty(val), limits(k) = str2double(val{1}); end
-            end
-            use(i) = all(pose(1:2)>=limits(1:2) & pose(1:2)<=limits(3:4));
-        end
-        maps = maps(use);
-    end
-    assert(numel(maps)==1,'Положите в папку одну карту .osm или задайте её путь.');
-    mapFile = fullfile(maps(1).folder,maps(1).name);
+    files = dir(folder);
+    names = {files(~[files.isdir]).name};
+    maps = names(endsWith(names,'.osm','IgnoreCase',true));
+    assert(~isempty(maps),'В папке %s нет карты. Добавьте один файл .osm.',folder);
+    assert(isscalar(maps),'В папке %s несколько карт. Оставьте один файл .osm.',folder);
+    mapFile = fullfile(folder,maps{1});
 end
 net = road_network(read_osm_roads(mapFile,pose(1),pose(2),0));
 x = net.x(net.s);

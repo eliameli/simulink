@@ -1,12 +1,12 @@
 function result = run_trip(folder,source,mapFile,engine,forward)
-% RUN_TRIP Process a folder of IMU recordings without reading GPS.
+% RUN_TRIP Use the selected trip folder, preferring supplied speed over IMU estimation.
 % result = run_trip() or run_trip(folder,'imu',[],'matlab')
 if nargin<1 || isempty(folder)
     folder = uigetdir(fullfile(fileparts(mfilename('fullpath')),'data'), ...
                        'Выберите папку поездки');
     if isequal(folder,0), result = []; return; end
 end
-if nargin<2, source = 'imu'; end
+if nargin<2, source = 'auto'; end
 if nargin<3, mapFile = []; end
 if nargin<4, engine = 'matlab'; end
 if nargin<5, forward = [0 1 0]; end

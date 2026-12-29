@@ -1,6 +1,6 @@
 function trip = nav_input(folder, speedSource, forward)
 % One clock in seconds, SI units, x forward, y up, z right.
-if nargin < 2, speedSource = 'imu'; end
+if nargin < 2, speedSource = 'auto'; end
 if nargin < 3, forward = [0 1 0]; end
 assert(isfolder(folder),'Нет папки поездки: %s',folder);
 [ha,A] = source(folder,'Accelerometer');
@@ -58,10 +58,19 @@ trip.restNoise = [norm(std(a0)),norm(std(w0))];
 trip.source = lower(char(speedSource));
 trip.heading = 0;
 
+if strcmp(trip.source,'auto')
+    [hv,V] = source(folder,'Speed',true);
+    if isempty(hv)
+        trip.source = 'imu';
+    else
+        trip.source = 'speed';
+    end
+elseif strcmp(trip.source,'speed')
+    [hv,V] = source(folder,'Speed');
+end
 if strcmp(trip.source,'imu')
     [trip.speed,trip.course] = inertial(trip,gravity);
 elseif strcmp(trip.source,'speed')
-    [hv,V] = source(folder,'Speed');
     if any(strcmpi(hv,'ModelTime_s'))
         tv = column(hv,V,{'ModelTime_s'});
     else
@@ -77,7 +86,7 @@ elseif strcmp(trip.source,'speed')
     trip.speed(available) = interp1(tv,v,min(t(available),tv(end)),'previous');
     [~,trip.course] = inertial(trip,gravity);
 else
-    error('Выберите imu либо speed.');
+    error('Выберите auto, imu или speed.');
 end
 assert(all(isfinite(trip.speed)),'Нечисловая скорость.');
 end
@@ -205,7 +214,7 @@ path = fullfile(folder,matches{1});
 [~,~,ext] = fileparts(path);
 if any(strcmpi(ext,{'.xls','.xlsx'}))
     cells = readcell(path,'Sheet',sheet);
-    if size(cells,1)<=1 && nargin==3 && optional
+    if size(cells,1)<=1 && nargin==3 && optional && ischar(sheet)
         h = {}; D = []; return
     end
     assert(size(cells,1)>1,'Пустой лист в %s',path);
