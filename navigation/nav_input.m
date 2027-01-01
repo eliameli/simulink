@@ -27,19 +27,53 @@ if ~isempty(hs)
         abs(trip.pose(2))<=180,'Проверьте широту и долготу в Start.');
 end
 
+trip.source = lower(char(speedSource));
+trip.heading = 0;
+
+if strcmp(trip.source,'auto')
+    [hv,V] = source(folder,'Speed',true);
+    if isempty(hv)
+        trip.source = 'imu';
+    else
+        trip.source = 'speed';
+    end
+elseif strcmp(trip.source,'speed')
+    [hv,V] = source(folder,'Speed');
+end
+relative = false;
+tv = []; v = [];
+if strcmp(trip.source,'speed')
+    relative = any(strcmpi(hv,'ModelTime_s'));
+    if relative
+        tv = column(hv,V,{'ModelTime_s'});
+    else
+        tv = column(hv,V,{'Time_s','Time (s)','seconds_elapsed'});
+    end
+    v = column(hv,V,{'Speed_mps','Velocity (m/s)','Speed_kmh'});
+    if any(strcmpi(hv,'Speed_kmh')), v = v/3.6; end
+    [tv,v] = ordered(tv,v,'Speed',3);
+end
+
 % The given position must refer to the first quiet interval.
 start = first+5;
 while start<=last-0.1
     wa = a(ta>=start-5 & ta<=start,:);
     ww = w(tw>=start-5 & tw<=start,:);
-    if isQuiet(wa,ww), break; end
+    % Only sensor-clock speed can confirm rest before the model starts.
+    stopped = false;
+    if ~relative && ~isempty(tv)
+        mask = tv>=start-5 & tv<=start;
+        ts = tv(mask);
+        stopped = numel(ts)>=3 && ts(end)-ts(1)>=2 && all(v(mask)<=0.2);
+    end
+    if isQuiet(wa,ww,stopped), break; end
     start = start+0.5;
 end
 assert(start<=last-0.1,'Нет 5 секунд покоя. Проверьте начало записи.');
 a0 = a(ta>=start-5 & ta<=start,:);
 w0 = w(tw>=start-5 & tw<=start,:);
 gravity = norm(mean(a0,1));
-assert(isQuiet(a0,w0), ...
+assert(isQuiet(a0,w0,stopped), ...
        'Проверьте единицы и крепление. Нужно 5 секунд покоя.');
 up = mean(a0,1)/gravity;
 forward = forward(:).';
@@ -55,30 +89,10 @@ trip.acc = interp1(ta,a,start+t)*C;
 trip.gyro = interp1(tw,w,start+t)*C;
 trip.bias = mean(w0,1)*C;
 trip.restNoise = [norm(std(a0)),norm(std(w0))];
-trip.source = lower(char(speedSource));
-trip.heading = 0;
-
-if strcmp(trip.source,'auto')
-    [hv,V] = source(folder,'Speed',true);
-    if isempty(hv)
-        trip.source = 'imu';
-    else
-        trip.source = 'speed';
-    end
-elseif strcmp(trip.source,'speed')
-    [hv,V] = source(folder,'Speed');
-end
 if strcmp(trip.source,'imu')
     [trip.speed,trip.course] = inertial(trip,gravity);
 elseif strcmp(trip.source,'speed')
-    if any(strcmpi(hv,'ModelTime_s'))
-        tv = column(hv,V,{'ModelTime_s'});
-    else
-        tv = column(hv,V,{'Time_s','Time (s)','seconds_elapsed'})-start;
-    end
-    v = column(hv,V,{'Speed_mps','Velocity (m/s)','Speed_kmh'});
-    if any(strcmpi(hv,'Speed_kmh')), v = v/3.6; end
-    [tv,v] = ordered(tv,v,'Speed',3);
+    if ~relative, tv = tv-start; end
     assert(all(v>=0) && tv(1)<=0.1 && tv(end)>=t(end)-3, ...
         'Проверьте начало, конец и знак скорости.');
     trip.speed = zeros(size(t));
@@ -91,9 +105,16 @@ end
 assert(all(isfinite(trip.speed)),'Нечисловая скорость.');
 end
 
-function yes = isQuiet(a,w)
+function yes = isQuiet(a,w,stopped)
 g = norm(mean(a,1));
-yes = g>8 && g<12 && norm(std(a))<0.6 && ...
+noise = norm(std(a));
+quietAcc = noise<0.6;
+if stopped && ~quietAcc && noise<1
+    % Check stability after averaging out high-frequency vibration over 0.25 s.
+    smooth = movmean(a,max(1,round(size(a,1)/20)),1);
+    quietAcc = norm(std(smooth))<0.15;
+end
+yes = g>8 && g<12 && quietAcc && ...
     norm(std(w))<0.025 && norm(mean(w,1))<0.05;
 end
 

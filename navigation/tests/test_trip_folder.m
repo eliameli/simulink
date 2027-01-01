@@ -32,6 +32,18 @@ assert(strcmp(imu.input.source,'imu') && imu.path_m<1e-6);
 delete(fullfile(folder,'Speed.csv'));
 r = run_trip(folder);
 assert(strcmp(r.input.source,'imu') && r.path_m<1e-6);
+% Vibration alone should not skip a speed-confirmed initial stop.
+vibration = 1.1*sin(2*pi*12*t).*(t<5);
+writeCsv(folder,'Accelerometer.csv','Time_s,X,Y,Z',[t vibration zero 9.81+zero]);
+writeCsv(folder,'Speed.csv','Time_s,Speed_mps',[t zero]);
+still = nav_input(folder);
+assert(still.start==5);
+writeCsv(folder,'Speed.csv','Time_s,Speed_mps',[t double(t<5)]);
+moving = nav_input(folder);
+assert(moving.start>5);
+writeCsv(folder,'Speed.csv','ModelTime_s,Speed_mps',[t zero]);
+relative = nav_input(folder);
+assert(relative.start>5);
 copyfile(map,fullfile(folder,'other.osm'));
 checkError(folder,r.input,'несколько карт');
 delete(fullfile(folder,'other.osm'));
